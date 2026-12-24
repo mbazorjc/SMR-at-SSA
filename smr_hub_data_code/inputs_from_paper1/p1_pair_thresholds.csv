@@ -1,0 +1,473 @@
+day,cc,node,gateway,source,n_vantages,n_evidenced,lambda_nu1_ms,lambda_nu2_opt_ms,lambda_nu2_con_ms,dest_network
+2026-12-02,KE,Chuka,AE_Dubai,m4_pair_thresholds,1,0,287.530805,inf,inf,AS15412
+2026-12-02,KE,Chuka,GB_Slough,m4_pair_thresholds,1,0,129.303227,inf,inf,
+2026-12-02,KE,Chuka,NL_Amsterdam,m4_pair_thresholds,1,0,133.002933,inf,inf,
+2026-12-02,KE,Chuka,PT_Lisbon,m4_pair_thresholds,1,0,177.144457,inf,inf,
+2026-12-02,KE,Chuka,PT_Sines,m4_pair_thresholds,1,0,180.4364,inf,inf,
+2026-12-02,KE,Nairobi,AE_Dubai,m4_pair_thresholds,3,2,260.654494,inf,inf,AS15412
+2026-12-02,KE,Nairobi,GB_Slough,m4_pair_thresholds,3,1,143.552011,inf,inf,
+2026-12-02,KE,Nairobi,NL_Amsterdam,m4_pair_thresholds,3,1,131.472436,inf,inf,
+2026-12-02,KE,Nairobi,PT_Lisbon,m4_pair_thresholds,3,3,168.313878,196.066897,196.801631,
+2026-12-02,KE,Nairobi,PT_Sines,m4_pair_thresholds,3,1,174.24107,inf,inf,
+2026-12-02,NG,Abuja,AE_Dubai,m4_pair_thresholds,2,0,214.203367,inf,inf,AS15412
+2026-12-02,NG,Abuja,GB_Slough,m4_pair_thresholds,2,0,120.497996,inf,inf,
+2026-12-02,NG,Abuja,NL_Amsterdam,m4_pair_thresholds,1,0,117.553077,inf,inf,
+2026-12-02,NG,Abuja,PT_Lisbon,m4_pair_thresholds,2,1,86.088087,inf,inf,
+2026-12-02,NG,Abuja,PT_Sines,m4_pair_thresholds,2,0,88.645518,inf,inf,
+2026-12-02,NG,Kano,AE_Dubai,m4_pair_thresholds,1,0,233.883507,inf,inf,AS15412
+2026-12-02,NG,Kano,GB_Slough,m4_pair_thresholds,1,0,113.544759,inf,inf,
+2026-12-02,NG,Kano,NL_Amsterdam,m4_pair_thresholds,1,0,133.193294,inf,inf,
+2026-12-02,NG,Kano,PT_Lisbon,m4_pair_thresholds,1,0,156.824548,inf,inf,
+2026-12-02,NG,Kano,PT_Sines,m4_pair_thresholds,1,0,167.355441,inf,inf,
+2026-12-02,NG,Lagos,AE_Dubai,m4_pair_thresholds,2,1,233.066251,inf,inf,AS15412
+2026-12-02,NG,Lagos,GB_Slough,m4_pair_thresholds,2,2,104.530306,inf,inf,
+2026-12-02,NG,Lagos,NL_Amsterdam,m4_pair_thresholds,2,2,110.77534,208.489121,inf,
+2026-12-02,NG,Lagos,PT_Lisbon,m4_pair_thresholds,2,2,103.96728,inf,inf,
+2026-12-02,NG,Lagos,PT_Sines,m4_pair_thresholds,2,0,110.864318,inf,inf,
+2026-12-02,ZA,Cape Town,AE_Dubai,m4_pair_thresholds,7,4,237.683783,269.432673,269.432673,AS15412
+2026-12-02,ZA,Cape Town,GB_Slough,m4_pair_thresholds,7,4,146.981025,153.769683,inf,
+2026-12-02,ZA,Cape Town,NL_Amsterdam,m4_pair_thresholds,7,5,140.23032,148.386388,149.502576,
+2026-12-02,ZA,Cape Town,PT_Lisbon,m4_pair_thresholds,7,4,112.5893,179.109881,inf,
+2026-12-02,ZA,Cape Town,PT_Sines,m4_pair_thresholds,7,2,116.299993,inf,inf,
+2026-12-02,ZA,Durban,AE_Dubai,m4_pair_thresholds,3,2,282.150142,inf,inf,AS15412
+2026-12-02,ZA,Durban,GB_Slough,m4_pair_thresholds,3,3,170.074826,inf,inf,
+2026-12-02,ZA,Durban,NL_Amsterdam,m4_pair_thresholds,3,3,168.187421,168.749972,inf,
+2026-12-02,ZA,Durban,PT_Lisbon,m4_pair_thresholds,3,2,196.135096,199.710801,199.710801,
+2026-12-02,ZA,Durban,PT_Sines,m4_pair_thresholds,2,0,204.195813,inf,inf,
+2026-12-02,ZA,Gqeberha,AE_Dubai,m4_pair_thresholds,1,1,280.858886,inf,inf,AS15412
+2026-12-02,ZA,Gqeberha,GB_Slough,m4_pair_thresholds,1,0,150.161291,inf,inf,
+2026-12-02,ZA,Gqeberha,NL_Amsterdam,m4_pair_thresholds,1,1,155.47537,inf,inf,
+2026-12-02,ZA,Gqeberha,PT_Lisbon,m4_pair_thresholds,1,1,185.010837,inf,inf,
+2026-12-02,ZA,Gqeberha,PT_Sines,m4_pair_thresholds,1,0,192.270317,inf,inf,
+2026-12-02,ZA,Johannesburg,AE_Dubai,m4_pair_thresholds,9,5,261.177034,288.168638,288.168638,AS15412
+2026-12-02,ZA,Johannesburg,GB_Slough,m4_pair_thresholds,9,6,150.947653,168.741927,inf,
+2026-12-02,ZA,Johannesburg,NL_Amsterdam,m4_pair_thresholds,9,8,163.920156,166.471848,166.471848,
+2026-12-02,ZA,Johannesburg,PT_Lisbon,m4_pair_thresholds,9,6,128.963688,160.73853,162.252412,
+2026-12-02,ZA,Johannesburg,PT_Sines,m4_pair_thresholds,9,4,130.915156,inf,inf,
+2026-12-02,ZA,Pretoria,AE_Dubai,m4_pair_thresholds,2,2,270.182005,inf,inf,AS15412
+2026-12-02,ZA,Pretoria,GB_Slough,m4_pair_thresholds,2,0,161.453223,inf,inf,
+2026-12-02,ZA,Pretoria,NL_Amsterdam,m4_pair_thresholds,2,0,172.330509,inf,inf,
+2026-12-02,ZA,Pretoria,PT_Lisbon,m4_pair_thresholds,2,0,129.860358,inf,inf,
+2026-12-02,ZA,Pretoria,PT_Sines,m4_pair_thresholds,2,0,134.957779,inf,inf,
+2026-12-02,NG,Abuja,AE_Dubai_AS15802,dubai_asn_control (ping only),2,0,221.963975,inf,inf,AS15802
+2026-12-02,NG,Abuja,AE_Dubai_AS3491,dubai_asn_control (ping only),2,0,370.294464,inf,inf,AS3491
+2026-12-02,ZA,Cape Town,AE_Dubai_AS15802,dubai_asn_control (ping only),6,0,243.582804,inf,inf,AS15802
+2026-12-02,ZA,Cape Town,AE_Dubai_AS3491,dubai_asn_control (ping only),7,0,315.686164,inf,inf,AS3491
+2026-12-02,ZA,Cape Town,AE_Dubai_AS42473,dubai_asn_control (ping only),3,0,249.786807,inf,inf,AS42473
+2026-12-02,ZA,Cape Town,AE_Dubai_AS57187,dubai_asn_control (ping only),2,0,244.68159,inf,inf,AS57187
+2026-12-02,KE,Chuka,AE_Dubai_AS15802,dubai_asn_control (ping only),1,0,162.592405,inf,inf,AS15802
+2026-12-02,KE,Chuka,AE_Dubai_AS3491,dubai_asn_control (ping only),1,0,253.944648,inf,inf,AS3491
+2026-12-02,KE,Chuka,AE_Dubai_AS42473,dubai_asn_control (ping only),1,0,168.436446,inf,inf,AS42473
+2026-12-02,ZA,Durban,AE_Dubai_AS15802,dubai_asn_control (ping only),3,0,287.94364,inf,inf,AS15802
+2026-12-02,ZA,Durban,AE_Dubai_AS3491,dubai_asn_control (ping only),3,0,364.740126,inf,inf,AS3491
+2026-12-02,ZA,Durban,AE_Dubai_AS42473,dubai_asn_control (ping only),2,0,296.647131,inf,inf,AS42473
+2026-12-02,ZA,Durban,AE_Dubai_AS57187,dubai_asn_control (ping only),1,0,337.553868,inf,inf,AS57187
+2026-12-02,ZA,Gqeberha,AE_Dubai_AS15802,dubai_asn_control (ping only),1,0,258.481166,inf,inf,AS15802
+2026-12-02,ZA,Gqeberha,AE_Dubai_AS3491,dubai_asn_control (ping only),1,0,328.711471,inf,inf,AS3491
+2026-12-02,ZA,Johannesburg,AE_Dubai_AS15802,dubai_asn_control (ping only),7,0,271.566309,inf,inf,AS15802
+2026-12-02,ZA,Johannesburg,AE_Dubai_AS3491,dubai_asn_control (ping only),9,0,325.578471,inf,inf,AS3491
+2026-12-02,ZA,Johannesburg,AE_Dubai_AS42473,dubai_asn_control (ping only),2,0,106.84215,inf,inf,AS42473
+2026-12-02,ZA,Johannesburg,AE_Dubai_AS57187,dubai_asn_control (ping only),2,0,276.242112,inf,inf,AS57187
+2026-12-02,NG,Kano,AE_Dubai_AS15802,dubai_asn_control (ping only),1,0,320.467992,inf,inf,AS15802
+2026-12-02,NG,Kano,AE_Dubai_AS3491,dubai_asn_control (ping only),1,0,325.713123,inf,inf,AS3491
+2026-12-02,NG,Lagos,AE_Dubai_AS15802,dubai_asn_control (ping only),1,0,288.681417,inf,inf,AS15802
+2026-12-02,NG,Lagos,AE_Dubai_AS3491,dubai_asn_control (ping only),2,0,277.065488,inf,inf,AS3491
+2026-12-02,NG,Lagos,AE_Dubai_AS42473,dubai_asn_control (ping only),1,0,213.955185,inf,inf,AS42473
+2026-12-02,NG,Lagos,AE_Dubai_AS57187,dubai_asn_control (ping only),1,0,294.925344,inf,inf,AS57187
+2026-12-02,KE,Nairobi,AE_Dubai_AS15802,dubai_asn_control (ping only),2,0,258.071464,inf,inf,AS15802
+2026-12-02,KE,Nairobi,AE_Dubai_AS3491,dubai_asn_control (ping only),3,0,249.925516,inf,inf,AS3491
+2026-12-02,KE,Nairobi,AE_Dubai_AS42473,dubai_asn_control (ping only),2,0,302.850031,inf,inf,AS42473
+2026-12-02,KE,Nairobi,AE_Dubai_AS57187,dubai_asn_control (ping only),1,0,304.428437,inf,inf,AS57187
+2026-12-02,ZA,Pretoria,AE_Dubai_AS15802,dubai_asn_control (ping only),2,0,264.004928,inf,inf,AS15802
+2026-12-02,ZA,Pretoria,AE_Dubai_AS3491,dubai_asn_control (ping only),2,0,355.519626,inf,inf,AS3491
+2026-12-02,ZA,Pretoria,AE_Dubai_AS42473,dubai_asn_control (ping only),1,0,263.83926,inf,inf,AS42473
+2026-12-10,NG,Abuja,PT_Sines,reharvest,2,0,88.843602,inf,inf,
+2026-12-10,NG,Abuja,PT_Lisbon,reharvest,2,1,85.958358,inf,inf,
+2026-12-10,NG,Abuja,GB_Slough,reharvest,2,0,120.377254,inf,inf,
+2026-12-10,NG,Abuja,NL_Amsterdam,reharvest,1,0,112.101785,inf,inf,
+2026-12-10,NG,Abuja,AE_Dubai,reharvest,2,0,212.30464,inf,inf,AS15412
+2026-12-10,NG,Abuja,AE_Dubai_AS15802,reharvest,2,1,218.441481,inf,inf,AS15802
+2026-12-10,NG,Abuja,AE_Dubai_AS3491,reharvest,2,0,352.977466,inf,inf,AS3491
+2026-12-10,NG,Abuja,AE_Dubai_AS42473,reharvest,2,1,215.655298,inf,inf,AS42473
+2026-12-10,NG,Abuja,AE_Dubai_AS57187,reharvest,2,0,215.805011,inf,inf,AS57187
+2026-12-10,NG,Abuja,AE_Dubai_AS215024,reharvest,2,0,219.36669,inf,inf,AS215024
+2026-12-10,NG,Abuja,DE_Frankfurt,reharvest,2,0,116.991883,inf,inf,AS12008
+2026-12-10,NG,Abuja,FR_Paris,reharvest,2,0,112.805627,inf,inf,AS12008
+2026-12-10,NG,Abuja,ES_Madrid,reharvest,2,0,93.015305,inf,inf,AS12008
+2026-12-10,ZA,Cape Town,PT_Sines,reharvest,7,2,115.446916,inf,inf,
+2026-12-10,ZA,Cape Town,PT_Lisbon,reharvest,7,5,112.487025,178.985073,inf,
+2026-12-10,ZA,Cape Town,GB_Slough,reharvest,7,4,146.999611,153.437044,inf,
+2026-12-10,ZA,Cape Town,NL_Amsterdam,reharvest,7,5,139.915732,148.452791,150.662937,
+2026-12-10,ZA,Cape Town,AE_Dubai,reharvest,7,4,237.809329,268.354976,268.354976,AS15412
+2026-12-10,ZA,Cape Town,AE_Dubai_AS15802,reharvest,7,5,242.373761,256.532601,256.532601,AS15802
+2026-12-10,ZA,Cape Town,AE_Dubai_AS3491,reharvest,7,0,299.614977,inf,inf,AS3491
+2026-12-10,ZA,Cape Town,AE_Dubai_AS42473,reharvest,7,7,236.963176,243.773288,243.773288,AS42473
+2026-12-10,ZA,Cape Town,AE_Dubai_AS57187,reharvest,7,4,244.122463,263.257429,263.257429,AS57187
+2026-12-10,ZA,Cape Town,AE_Dubai_AS215024,reharvest,7,4,240.453963,260.862691,260.862691,AS215024
+2026-12-10,ZA,Cape Town,DE_Frankfurt,reharvest,7,0,151.217685,inf,inf,AS12008
+2026-12-10,ZA,Cape Town,FR_Paris,reharvest,7,0,138.631982,inf,inf,AS12008
+2026-12-10,ZA,Cape Town,ES_Madrid,reharvest,7,1,119.505234,inf,inf,AS12008
+2026-12-10,KE,Chuka,PT_Sines,reharvest,1,0,174.601887,inf,inf,
+2026-12-10,KE,Chuka,PT_Lisbon,reharvest,1,0,171.881179,inf,inf,
+2026-12-10,KE,Chuka,GB_Slough,reharvest,1,1,130.591603,inf,inf,
+2026-12-10,KE,Chuka,NL_Amsterdam,reharvest,1,0,133.070146,inf,inf,
+2026-12-10,KE,Chuka,AE_Dubai,reharvest,1,0,281.452594,inf,inf,AS15412
+2026-12-10,KE,Chuka,AE_Dubai_AS15802,reharvest,1,0,162.306086,inf,inf,AS15802
+2026-12-10,KE,Chuka,AE_Dubai_AS3491,reharvest,1,0,247.765092,inf,inf,AS3491
+2026-12-10,KE,Chuka,AE_Dubai_AS42473,reharvest,1,0,168.482467,inf,inf,AS42473
+2026-12-10,KE,Chuka,AE_Dubai_AS57187,reharvest,1,0,210.299082,inf,inf,AS57187
+2026-12-10,KE,Chuka,AE_Dubai_AS215024,reharvest,1,0,243.294829,inf,inf,AS215024
+2026-12-10,KE,Chuka,DE_Frankfurt,reharvest,1,0,127.974465,inf,inf,AS12008
+2026-12-10,KE,Chuka,FR_Paris,reharvest,1,0,142.149984,inf,inf,AS12008
+2026-12-10,KE,Chuka,ES_Madrid,reharvest,1,0,172.800219,inf,inf,AS12008
+2026-12-10,ZA,Durban,PT_Sines,reharvest,2,0,197.059778,inf,inf,
+2026-12-10,ZA,Durban,PT_Lisbon,reharvest,3,3,199.633946,203.417951,203.417951,
+2026-12-10,ZA,Durban,GB_Slough,reharvest,3,3,169.940649,inf,inf,
+2026-12-10,ZA,Durban,NL_Amsterdam,reharvest,3,3,168.827303,169.811807,inf,
+2026-12-10,ZA,Durban,AE_Dubai,reharvest,3,2,276.065614,inf,inf,AS15412
+2026-12-10,ZA,Durban,AE_Dubai_AS15802,reharvest,3,3,279.001505,400.105381,400.105381,AS15802
+2026-12-10,ZA,Durban,AE_Dubai_AS3491,reharvest,3,0,350.535301,inf,inf,AS3491
+2026-12-10,ZA,Durban,AE_Dubai_AS42473,reharvest,3,3,283.629481,289.855735,289.855735,AS42473
+2026-12-10,ZA,Durban,AE_Dubai_AS57187,reharvest,3,2,279.326682,inf,inf,AS57187
+2026-12-10,ZA,Durban,AE_Dubai_AS215024,reharvest,3,3,272.55983,inf,inf,AS215024
+2026-12-10,ZA,Durban,DE_Frankfurt,reharvest,3,0,174.132644,inf,inf,AS12008
+2026-12-10,ZA,Durban,FR_Paris,reharvest,3,0,169.257453,inf,inf,AS12008
+2026-12-10,ZA,Durban,ES_Madrid,reharvest,3,0,184.615838,inf,inf,AS12008
+2026-12-10,ZA,Gqeberha,PT_Sines,reharvest,1,0,197.976642,inf,inf,
+2026-12-10,ZA,Gqeberha,PT_Lisbon,reharvest,1,1,184.928913,inf,inf,
+2026-12-10,ZA,Gqeberha,GB_Slough,reharvest,1,0,150.077137,inf,inf,
+2026-12-10,ZA,Gqeberha,NL_Amsterdam,reharvest,1,1,156.452101,inf,inf,
+2026-12-10,ZA,Gqeberha,AE_Dubai,reharvest,1,1,279.695542,inf,inf,AS15412
+2026-12-10,ZA,Gqeberha,AE_Dubai_AS15802,reharvest,1,1,256.618977,inf,inf,AS15802
+2026-12-10,ZA,Gqeberha,AE_Dubai_AS3491,reharvest,1,0,312.311705,inf,inf,AS3491
+2026-12-10,ZA,Gqeberha,AE_Dubai_AS42473,reharvest,1,1,268.639681,inf,inf,AS42473
+2026-12-10,ZA,Gqeberha,AE_Dubai_AS57187,reharvest,1,1,276.470754,inf,inf,AS57187
+2026-12-10,ZA,Gqeberha,AE_Dubai_AS215024,reharvest,1,0,339.782091,inf,inf,AS215024
+2026-12-10,ZA,Gqeberha,DE_Frankfurt,reharvest,1,0,161.695419,inf,inf,AS12008
+2026-12-10,ZA,Gqeberha,FR_Paris,reharvest,1,0,155.853763,inf,inf,AS12008
+2026-12-10,ZA,Gqeberha,ES_Madrid,reharvest,1,0,201.55892,inf,inf,AS12008
+2026-12-10,ZA,Johannesburg,PT_Sines,reharvest,9,4,130.96154,inf,inf,
+2026-12-10,ZA,Johannesburg,PT_Lisbon,reharvest,9,6,128.184519,154.222674,inf,
+2026-12-10,ZA,Johannesburg,GB_Slough,reharvest,9,5,153.839742,168.003633,inf,
+2026-12-10,ZA,Johannesburg,NL_Amsterdam,reharvest,9,8,165.209376,167.372856,195.554202,
+2026-12-10,ZA,Johannesburg,AE_Dubai,reharvest,9,5,260.523699,287.490722,287.490722,AS15412
+2026-12-10,ZA,Johannesburg,AE_Dubai_AS15802,reharvest,9,5,109.124897,294.999854,294.999854,AS15802
+2026-12-10,ZA,Johannesburg,AE_Dubai_AS3491,reharvest,9,0,295.387423,inf,inf,AS3491
+2026-12-10,ZA,Johannesburg,AE_Dubai_AS42473,reharvest,9,5,107.24053,303.197461,303.197461,AS42473
+2026-12-10,ZA,Johannesburg,AE_Dubai_AS57187,reharvest,9,4,107.107166,334.509564,334.509564,AS57187
+2026-12-10,ZA,Johannesburg,AE_Dubai_AS215024,reharvest,9,7,199.798261,270.938576,270.938576,AS215024
+2026-12-10,ZA,Johannesburg,DE_Frankfurt,reharvest,9,0,168.397172,inf,inf,AS12008
+2026-12-10,ZA,Johannesburg,FR_Paris,reharvest,9,0,156.348409,inf,inf,AS12008
+2026-12-10,ZA,Johannesburg,ES_Madrid,reharvest,9,0,153.807473,inf,inf,AS12008
+2026-12-10,NG,Kano,PT_Sines,reharvest,1,0,165.088483,inf,inf,
+2026-12-10,NG,Kano,PT_Lisbon,reharvest,1,0,154.802402,inf,inf,
+2026-12-10,NG,Kano,GB_Slough,reharvest,1,0,116.806078,inf,inf,
+2026-12-10,NG,Kano,NL_Amsterdam,reharvest,1,0,140.020179,inf,inf,
+2026-12-10,NG,Kano,AE_Dubai,reharvest,1,0,226.843678,inf,inf,AS15412
+2026-12-10,NG,Kano,AE_Dubai_AS15802,reharvest,1,0,314.232787,inf,inf,AS15802
+2026-12-10,NG,Kano,AE_Dubai_AS3491,reharvest,1,0,334.766156,inf,inf,AS3491
+2026-12-10,NG,Kano,AE_Dubai_AS42473,reharvest,1,0,297.233953,inf,inf,AS42473
+2026-12-10,NG,Kano,AE_Dubai_AS57187,reharvest,1,0,299.84688,inf,inf,AS57187
+2026-12-10,NG,Kano,AE_Dubai_AS215024,reharvest,1,0,289.689769,inf,inf,AS215024
+2026-12-10,NG,Kano,DE_Frankfurt,reharvest,1,0,138.456905,inf,inf,AS12008
+2026-12-10,NG,Kano,FR_Paris,reharvest,1,0,126.735873,inf,inf,AS12008
+2026-12-10,NG,Kano,ES_Madrid,reharvest,1,0,150.08399,inf,inf,AS12008
+2026-12-10,NG,Lagos,PT_Sines,reharvest,2,0,110.802685,inf,inf,
+2026-12-10,NG,Lagos,PT_Lisbon,reharvest,2,2,103.901474,inf,inf,
+2026-12-10,NG,Lagos,GB_Slough,reharvest,2,2,104.40217,inf,inf,
+2026-12-10,NG,Lagos,NL_Amsterdam,reharvest,2,2,110.761071,202.399971,inf,
+2026-12-10,NG,Lagos,AE_Dubai,reharvest,2,1,231.999302,inf,inf,AS15412
+2026-12-10,NG,Lagos,AE_Dubai_AS15802,reharvest,2,2,236.019104,287.331074,287.331074,AS15802
+2026-12-10,NG,Lagos,AE_Dubai_AS3491,reharvest,2,0,261.213197,inf,inf,AS3491
+2026-12-10,NG,Lagos,AE_Dubai_AS42473,reharvest,2,1,213.703453,inf,inf,AS42473
+2026-12-10,NG,Lagos,AE_Dubai_AS57187,reharvest,2,1,215.112503,inf,inf,AS57187
+2026-12-10,NG,Lagos,AE_Dubai_AS215024,reharvest,2,1,210.648346,inf,inf,AS215024
+2026-12-10,NG,Lagos,DE_Frankfurt,reharvest,2,0,113.605503,inf,inf,AS12008
+2026-12-10,NG,Lagos,FR_Paris,reharvest,2,0,108.778521,inf,inf,AS12008
+2026-12-10,NG,Lagos,ES_Madrid,reharvest,2,0,124.109923,inf,inf,AS12008
+2026-12-10,KE,Nairobi,PT_Sines,reharvest,3,0,173.871585,inf,inf,
+2026-12-10,KE,Nairobi,PT_Lisbon,reharvest,3,3,167.539921,191.558241,inf,
+2026-12-10,KE,Nairobi,GB_Slough,reharvest,3,1,141.702578,inf,inf,
+2026-12-10,KE,Nairobi,NL_Amsterdam,reharvest,3,2,131.441863,inf,inf,
+2026-12-10,KE,Nairobi,AE_Dubai,reharvest,3,2,259.523581,inf,inf,AS15412
+2026-12-10,KE,Nairobi,AE_Dubai_AS15802,reharvest,3,3,258.442693,390.495974,390.495974,AS15802
+2026-12-10,KE,Nairobi,AE_Dubai_AS3491,reharvest,3,0,242.746146,inf,inf,AS3491
+2026-12-10,KE,Nairobi,AE_Dubai_AS42473,reharvest,3,3,248.495948,inf,inf,AS42473
+2026-12-10,KE,Nairobi,AE_Dubai_AS57187,reharvest,3,1,262.493768,inf,inf,AS57187
+2026-12-10,KE,Nairobi,AE_Dubai_AS215024,reharvest,3,2,168.846362,inf,inf,AS215024
+2026-12-10,KE,Nairobi,DE_Frankfurt,reharvest,3,0,158.357595,inf,inf,AS12008
+2026-12-10,KE,Nairobi,FR_Paris,reharvest,3,0,145.190977,inf,inf,AS12008
+2026-12-10,KE,Nairobi,ES_Madrid,reharvest,3,1,160.275467,inf,inf,AS12008
+2026-12-10,ZA,Pretoria,PT_Sines,reharvest,2,0,134.248793,inf,inf,
+2026-12-10,ZA,Pretoria,PT_Lisbon,reharvest,2,0,129.121845,inf,inf,
+2026-12-10,ZA,Pretoria,GB_Slough,reharvest,2,0,161.575951,inf,inf,
+2026-12-10,ZA,Pretoria,NL_Amsterdam,reharvest,2,0,171.95776,inf,inf,
+2026-12-10,ZA,Pretoria,AE_Dubai,reharvest,2,2,269.161488,inf,inf,AS15412
+2026-12-10,ZA,Pretoria,AE_Dubai_AS15802,reharvest,2,1,267.905857,inf,inf,AS15802
+2026-12-10,ZA,Pretoria,AE_Dubai_AS3491,reharvest,2,0,338.192107,inf,inf,AS3491
+2026-12-10,ZA,Pretoria,AE_Dubai_AS42473,reharvest,2,1,262.721006,inf,inf,AS42473
+2026-12-10,ZA,Pretoria,AE_Dubai_AS57187,reharvest,2,1,286.010587,inf,inf,AS57187
+2026-12-10,ZA,Pretoria,AE_Dubai_AS215024,reharvest,2,1,259.826291,inf,inf,AS215024
+2026-12-10,ZA,Pretoria,DE_Frankfurt,reharvest,2,0,199.049008,inf,inf,AS12008
+2026-12-10,ZA,Pretoria,FR_Paris,reharvest,2,0,155.954304,inf,inf,AS12008
+2026-12-10,ZA,Pretoria,ES_Madrid,reharvest,2,0,138.174509,inf,inf,AS12008
+2026-12-13,NG,Abuja,PT_Sines,reharvest,1,0,88.856658,inf,inf,
+2026-12-13,NG,Abuja,PT_Lisbon,reharvest,1,0,85.957694,inf,inf,
+2026-12-13,NG,Abuja,GB_Slough,reharvest,1,0,120.397953,inf,inf,
+2026-12-13,NG,Abuja,NL_Amsterdam,reharvest,1,0,112.242201,inf,inf,
+2026-12-13,NG,Abuja,AE_Dubai,reharvest,1,0,212.889148,inf,inf,AS15412
+2026-12-13,NG,Abuja,AE_Dubai_AS15802,reharvest,1,1,213.941698,inf,inf,AS15802
+2026-12-13,NG,Abuja,AE_Dubai_AS3491,reharvest,1,0,356.135155,inf,inf,AS3491
+2026-12-13,NG,Abuja,AE_Dubai_AS42473,reharvest,1,1,216.135226,inf,inf,AS42473
+2026-12-13,NG,Abuja,AE_Dubai_AS57187,reharvest,1,0,217.53958,inf,inf,AS57187
+2026-12-13,NG,Abuja,AE_Dubai_AS215024,reharvest,1,0,220.327246,inf,inf,AS215024
+2026-12-13,NG,Abuja,DE_Frankfurt,reharvest,1,0,116.945721,inf,inf,AS12008
+2026-12-13,NG,Abuja,FR_Paris,reharvest,1,0,112.854076,inf,inf,AS12008
+2026-12-13,NG,Abuja,ES_Madrid,reharvest,1,0,93.056993,inf,inf,AS12008
+2026-12-13,ZA,Cape Town,PT_Sines,reharvest,7,2,115.450926,inf,inf,
+2026-12-13,ZA,Cape Town,PT_Lisbon,reharvest,7,5,112.416886,179.008195,inf,
+2026-12-13,ZA,Cape Town,GB_Slough,reharvest,7,3,146.869139,inf,inf,
+2026-12-13,ZA,Cape Town,NL_Amsterdam,reharvest,7,5,139.951563,148.383128,150.753586,
+2026-12-13,ZA,Cape Town,AE_Dubai,reharvest,7,1,237.805144,inf,inf,AS15412
+2026-12-13,ZA,Cape Town,AE_Dubai_AS15802,reharvest,7,5,243.488292,334.870953,334.870953,AS15802
+2026-12-13,ZA,Cape Town,AE_Dubai_AS3491,reharvest,7,0,299.849382,inf,inf,AS3491
+2026-12-13,ZA,Cape Town,AE_Dubai_AS42473,reharvest,7,5,236.920382,243.547503,243.547503,AS42473
+2026-12-13,ZA,Cape Town,AE_Dubai_AS57187,reharvest,7,1,243.109845,inf,inf,AS57187
+2026-12-13,ZA,Cape Town,AE_Dubai_AS215024,reharvest,7,3,241.54571,inf,inf,AS215024
+2026-12-13,ZA,Cape Town,DE_Frankfurt,reharvest,7,0,143.535593,inf,inf,AS12008
+2026-12-13,ZA,Cape Town,FR_Paris,reharvest,7,0,140.762083,inf,inf,AS12008
+2026-12-13,ZA,Cape Town,ES_Madrid,reharvest,7,1,119.373192,inf,inf,AS12008
+2026-12-13,KE,Chuka,PT_Sines,reharvest,1,0,174.428581,inf,inf,
+2026-12-13,KE,Chuka,PT_Lisbon,reharvest,1,0,172.129997,inf,inf,
+2026-12-13,KE,Chuka,GB_Slough,reharvest,1,1,130.639761,inf,inf,
+2026-12-13,KE,Chuka,NL_Amsterdam,reharvest,1,0,133.079953,inf,inf,
+2026-12-13,KE,Chuka,AE_Dubai,reharvest,1,0,281.82783,inf,inf,AS15412
+2026-12-13,KE,Chuka,AE_Dubai_AS15802,reharvest,1,0,162.706269,inf,inf,AS15802
+2026-12-13,KE,Chuka,AE_Dubai_AS3491,reharvest,1,0,247.793358,inf,inf,AS3491
+2026-12-13,KE,Chuka,AE_Dubai_AS42473,reharvest,1,0,168.384367,inf,inf,AS42473
+2026-12-13,KE,Chuka,AE_Dubai_AS57187,reharvest,1,0,168.237652,inf,inf,AS57187
+2026-12-13,KE,Chuka,AE_Dubai_AS215024,reharvest,1,0,244.335624,inf,inf,AS215024
+2026-12-13,KE,Chuka,DE_Frankfurt,reharvest,1,0,126.812043,inf,inf,AS12008
+2026-12-13,KE,Chuka,FR_Paris,reharvest,1,0,142.113833,inf,inf,AS12008
+2026-12-13,KE,Chuka,ES_Madrid,reharvest,1,0,160.047159,inf,inf,AS12008
+2026-12-13,ZA,Durban,PT_Sines,reharvest,2,0,197.034872,inf,inf,
+2026-12-13,ZA,Durban,PT_Lisbon,reharvest,3,3,199.774155,202.302526,202.302526,
+2026-12-13,ZA,Durban,GB_Slough,reharvest,3,3,169.90682,inf,inf,
+2026-12-13,ZA,Durban,NL_Amsterdam,reharvest,3,3,168.884482,169.838478,inf,
+2026-12-13,ZA,Durban,AE_Dubai,reharvest,3,2,276.034814,inf,inf,AS15412
+2026-12-13,ZA,Durban,AE_Dubai_AS15802,reharvest,3,2,277.041497,inf,inf,AS15802
+2026-12-13,ZA,Durban,AE_Dubai_AS3491,reharvest,3,0,351.43922,inf,inf,AS3491
+2026-12-13,ZA,Durban,AE_Dubai_AS42473,reharvest,3,3,280.478191,286.209503,286.209503,AS42473
+2026-12-13,ZA,Durban,AE_Dubai_AS57187,reharvest,3,2,277.372884,inf,inf,AS57187
+2026-12-13,ZA,Durban,AE_Dubai_AS215024,reharvest,3,3,273.887739,inf,inf,AS215024
+2026-12-13,ZA,Durban,DE_Frankfurt,reharvest,3,0,174.021142,inf,inf,AS12008
+2026-12-13,ZA,Durban,FR_Paris,reharvest,3,0,169.686084,inf,inf,AS12008
+2026-12-13,ZA,Durban,ES_Madrid,reharvest,3,0,184.669904,inf,inf,AS12008
+2026-12-13,ZA,Gqeberha,PT_Sines,reharvest,1,0,192.159704,inf,inf,
+2026-12-13,ZA,Gqeberha,PT_Lisbon,reharvest,1,1,184.851084,inf,inf,
+2026-12-13,ZA,Gqeberha,GB_Slough,reharvest,1,0,150.012949,inf,inf,
+2026-12-13,ZA,Gqeberha,NL_Amsterdam,reharvest,1,1,156.437836,inf,inf,
+2026-12-13,ZA,Gqeberha,AE_Dubai,reharvest,1,1,279.725363,inf,inf,AS15412
+2026-12-13,ZA,Gqeberha,AE_Dubai_AS15802,reharvest,1,1,256.510705,inf,inf,AS15802
+2026-12-13,ZA,Gqeberha,AE_Dubai_AS3491,reharvest,1,0,313.977064,inf,inf,AS3491
+2026-12-13,ZA,Gqeberha,AE_Dubai_AS42473,reharvest,1,1,266.473034,inf,inf,AS42473
+2026-12-13,ZA,Gqeberha,AE_Dubai_AS57187,reharvest,1,1,269.698902,inf,inf,AS57187
+2026-12-13,ZA,Gqeberha,AE_Dubai_AS215024,reharvest,1,0,335.692512,inf,inf,AS215024
+2026-12-13,ZA,Gqeberha,DE_Frankfurt,reharvest,1,0,161.687645,inf,inf,AS12008
+2026-12-13,ZA,Gqeberha,FR_Paris,reharvest,1,0,155.821063,inf,inf,AS12008
+2026-12-13,ZA,Gqeberha,ES_Madrid,reharvest,1,0,200.553231,inf,inf,AS12008
+2026-12-13,ZA,Johannesburg,PT_Sines,reharvest,9,4,131.025775,inf,inf,
+2026-12-13,ZA,Johannesburg,PT_Lisbon,reharvest,9,6,128.08407,154.149169,inf,
+2026-12-13,ZA,Johannesburg,GB_Slough,reharvest,9,4,153.847107,inf,inf,
+2026-12-13,ZA,Johannesburg,NL_Amsterdam,reharvest,9,8,163.876705,166.349654,197.013453,
+2026-12-13,ZA,Johannesburg,AE_Dubai,reharvest,9,3,260.460674,inf,inf,AS15412
+2026-12-13,ZA,Johannesburg,AE_Dubai_AS15802,reharvest,9,2,109.119727,inf,inf,AS15802
+2026-12-13,ZA,Johannesburg,AE_Dubai_AS3491,reharvest,9,0,300.755969,inf,inf,AS3491
+2026-12-13,ZA,Johannesburg,AE_Dubai_AS42473,reharvest,9,3,107.182701,inf,inf,AS42473
+2026-12-13,ZA,Johannesburg,AE_Dubai_AS57187,reharvest,9,2,107.076272,inf,inf,AS57187
+2026-12-13,ZA,Johannesburg,AE_Dubai_AS215024,reharvest,9,6,253.587842,263.51953,263.51953,AS215024
+2026-12-13,ZA,Johannesburg,DE_Frankfurt,reharvest,9,0,161.144748,inf,inf,AS12008
+2026-12-13,ZA,Johannesburg,FR_Paris,reharvest,9,0,155.82092,inf,inf,AS12008
+2026-12-13,ZA,Johannesburg,ES_Madrid,reharvest,9,0,153.793881,inf,inf,AS12008
+2026-12-13,NG,Kano,PT_Sines,reharvest,1,0,166.163713,inf,inf,
+2026-12-13,NG,Kano,PT_Lisbon,reharvest,1,0,156.327583,inf,inf,
+2026-12-13,NG,Kano,GB_Slough,reharvest,1,0,117.133534,inf,inf,
+2026-12-13,NG,Kano,NL_Amsterdam,reharvest,1,0,131.979191,inf,inf,
+2026-12-13,NG,Kano,AE_Dubai,reharvest,1,0,230.299587,inf,inf,AS15412
+2026-12-13,NG,Kano,AE_Dubai_AS15802,reharvest,1,0,318.391316,inf,inf,AS15802
+2026-12-13,NG,Kano,AE_Dubai_AS3491,reharvest,1,0,320.335823,inf,inf,AS3491
+2026-12-13,NG,Kano,AE_Dubai_AS42473,reharvest,1,0,296.974355,inf,inf,AS42473
+2026-12-13,NG,Kano,AE_Dubai_AS57187,reharvest,1,0,290.687762,inf,inf,AS57187
+2026-12-13,NG,Kano,AE_Dubai_AS215024,reharvest,1,0,280.364175,inf,inf,AS215024
+2026-12-13,NG,Kano,DE_Frankfurt,reharvest,1,0,131.893862,inf,inf,AS12008
+2026-12-13,NG,Kano,FR_Paris,reharvest,1,0,143.252711,inf,inf,AS12008
+2026-12-13,NG,Kano,ES_Madrid,reharvest,1,0,150.850423,inf,inf,AS12008
+2026-12-13,NG,Lagos,PT_Sines,reharvest,2,0,110.813965,inf,inf,
+2026-12-13,NG,Lagos,PT_Lisbon,reharvest,2,2,103.936258,inf,inf,
+2026-12-13,NG,Lagos,GB_Slough,reharvest,2,2,104.423587,inf,inf,
+2026-12-13,NG,Lagos,NL_Amsterdam,reharvest,2,2,110.749317,197.766409,inf,
+2026-12-13,NG,Lagos,AE_Dubai,reharvest,2,1,232.008395,inf,inf,AS15412
+2026-12-13,NG,Lagos,AE_Dubai_AS15802,reharvest,2,1,236.010745,inf,inf,AS15802
+2026-12-13,NG,Lagos,AE_Dubai_AS3491,reharvest,2,0,260.610103,inf,inf,AS3491
+2026-12-13,NG,Lagos,AE_Dubai_AS42473,reharvest,2,1,215.665389,inf,inf,AS42473
+2026-12-13,NG,Lagos,AE_Dubai_AS57187,reharvest,2,1,214.973743,inf,inf,AS57187
+2026-12-13,NG,Lagos,AE_Dubai_AS215024,reharvest,2,1,210.541382,inf,inf,AS215024
+2026-12-13,NG,Lagos,DE_Frankfurt,reharvest,2,0,114.496993,inf,inf,AS12008
+2026-12-13,NG,Lagos,FR_Paris,reharvest,2,0,108.738091,inf,inf,AS12008
+2026-12-13,NG,Lagos,ES_Madrid,reharvest,2,0,124.062973,inf,inf,AS12008
+2026-12-13,KE,Nairobi,PT_Sines,reharvest,3,1,173.526405,inf,inf,
+2026-12-13,KE,Nairobi,PT_Lisbon,reharvest,3,3,167.041988,191.221502,192.198661,
+2026-12-13,KE,Nairobi,GB_Slough,reharvest,3,2,141.14776,inf,inf,
+2026-12-13,KE,Nairobi,NL_Amsterdam,reharvest,3,2,131.186729,inf,inf,
+2026-12-13,KE,Nairobi,AE_Dubai,reharvest,3,2,258.945202,inf,inf,AS15412
+2026-12-13,KE,Nairobi,AE_Dubai_AS15802,reharvest,3,2,249.134177,inf,inf,AS15802
+2026-12-13,KE,Nairobi,AE_Dubai_AS3491,reharvest,3,0,242.531837,inf,inf,AS3491
+2026-12-13,KE,Nairobi,AE_Dubai_AS42473,reharvest,3,3,247.784064,inf,inf,AS42473
+2026-12-13,KE,Nairobi,AE_Dubai_AS57187,reharvest,3,1,259.875709,inf,inf,AS57187
+2026-12-13,KE,Nairobi,AE_Dubai_AS215024,reharvest,3,2,165.12324,inf,inf,AS215024
+2026-12-13,KE,Nairobi,DE_Frankfurt,reharvest,3,0,147.405795,inf,inf,AS12008
+2026-12-13,KE,Nairobi,FR_Paris,reharvest,3,0,144.342107,inf,inf,AS12008
+2026-12-13,KE,Nairobi,ES_Madrid,reharvest,3,1,159.63544,inf,inf,AS12008
+2026-12-13,ZA,Pretoria,PT_Sines,reharvest,1,0,134.124882,inf,inf,
+2026-12-13,ZA,Pretoria,PT_Lisbon,reharvest,1,0,128.927261,inf,inf,
+2026-12-13,ZA,Pretoria,GB_Slough,reharvest,1,0,155.269753,inf,inf,
+2026-12-13,ZA,Pretoria,NL_Amsterdam,reharvest,1,0,176.307062,inf,inf,
+2026-12-13,ZA,Pretoria,AE_Dubai,reharvest,1,1,269.370061,inf,inf,AS15412
+2026-12-13,ZA,Pretoria,AE_Dubai_AS15802,reharvest,1,1,264.982158,inf,inf,AS15802
+2026-12-13,ZA,Pretoria,AE_Dubai_AS3491,reharvest,1,0,341.204745,inf,inf,AS3491
+2026-12-13,ZA,Pretoria,AE_Dubai_AS42473,reharvest,1,1,261.374476,inf,inf,AS42473
+2026-12-13,ZA,Pretoria,AE_Dubai_AS57187,reharvest,1,0,268.366619,inf,inf,AS57187
+2026-12-13,ZA,Pretoria,AE_Dubai_AS215024,reharvest,1,0,251.092539,inf,inf,AS215024
+2026-12-13,ZA,Pretoria,DE_Frankfurt,reharvest,1,0,182.896942,inf,inf,AS12008
+2026-12-13,ZA,Pretoria,FR_Paris,reharvest,1,0,157.602882,inf,inf,AS12008
+2026-12-13,ZA,Pretoria,ES_Madrid,reharvest,1,0,137.699297,inf,inf,AS12008
+2026-12-16,NG,Abuja,PT_Sines,reharvest,2,0,88.795582,inf,inf,
+2026-12-16,NG,Abuja,PT_Lisbon,reharvest,2,1,85.905728,inf,inf,
+2026-12-16,NG,Abuja,GB_Slough,reharvest,2,0,117.86613,inf,inf,
+2026-12-16,NG,Abuja,NL_Amsterdam,reharvest,2,0,114.410861,inf,inf,
+2026-12-16,NG,Abuja,AE_Dubai,reharvest,2,0,212.897296,inf,inf,AS15412
+2026-12-16,NG,Abuja,AE_Dubai_AS15802,reharvest,2,1,218.660327,inf,inf,AS15802
+2026-12-16,NG,Abuja,AE_Dubai_AS3491,reharvest,2,0,356.590961,inf,inf,AS3491
+2026-12-16,NG,Abuja,AE_Dubai_AS42473,reharvest,2,1,218.517362,inf,inf,AS42473
+2026-12-16,NG,Abuja,AE_Dubai_AS57187,reharvest,2,0,219.107403,inf,inf,AS57187
+2026-12-16,NG,Abuja,AE_Dubai_AS215024,reharvest,2,0,208.57694,inf,inf,AS215024
+2026-12-16,NG,Abuja,DE_Frankfurt,reharvest,2,0,117.053727,inf,inf,AS12008
+2026-12-16,NG,Abuja,FR_Paris,reharvest,2,0,112.850071,inf,inf,AS12008
+2026-12-16,NG,Abuja,ES_Madrid,reharvest,2,0,93.163888,inf,inf,AS12008
+2026-12-16,ZA,Cape Town,PT_Sines,reharvest,7,2,116.529252,inf,inf,
+2026-12-16,ZA,Cape Town,PT_Lisbon,reharvest,7,5,112.676936,178.999048,inf,
+2026-12-16,ZA,Cape Town,GB_Slough,reharvest,7,3,146.993332,inf,inf,
+2026-12-16,ZA,Cape Town,NL_Amsterdam,reharvest,7,2,139.943801,150.757929,150.757929,
+2026-12-16,ZA,Cape Town,AE_Dubai,reharvest,7,1,237.856061,inf,inf,AS15412
+2026-12-16,ZA,Cape Town,AE_Dubai_AS15802,reharvest,7,5,242.98939,334.016208,334.016208,AS15802
+2026-12-16,ZA,Cape Town,AE_Dubai_AS3491,reharvest,7,0,300.020808,inf,inf,AS3491
+2026-12-16,ZA,Cape Town,AE_Dubai_AS42473,reharvest,7,5,236.906642,243.769435,243.769435,AS42473
+2026-12-16,ZA,Cape Town,AE_Dubai_AS57187,reharvest,7,1,243.317,inf,inf,AS57187
+2026-12-16,ZA,Cape Town,AE_Dubai_AS215024,reharvest,7,3,241.481019,inf,inf,AS215024
+2026-12-16,ZA,Cape Town,DE_Frankfurt,reharvest,7,0,143.47735,inf,inf,AS12008
+2026-12-16,ZA,Cape Town,FR_Paris,reharvest,7,0,140.753788,inf,inf,AS12008
+2026-12-16,ZA,Cape Town,ES_Madrid,reharvest,7,1,119.519842,inf,inf,AS12008
+2026-12-16,KE,Chuka,PT_Sines,reharvest,1,0,176.572257,inf,inf,
+2026-12-16,KE,Chuka,PT_Lisbon,reharvest,1,0,174.150341,inf,inf,
+2026-12-16,KE,Chuka,GB_Slough,reharvest,1,1,134.725004,inf,inf,
+2026-12-16,KE,Chuka,NL_Amsterdam,reharvest,1,0,133.108335,inf,inf,
+2026-12-16,KE,Chuka,AE_Dubai,reharvest,1,0,282.077159,inf,inf,AS15412
+2026-12-16,KE,Chuka,AE_Dubai_AS15802,reharvest,1,0,210.704403,inf,inf,AS15802
+2026-12-16,KE,Chuka,AE_Dubai_AS3491,reharvest,1,0,245.561494,inf,inf,AS3491
+2026-12-16,KE,Chuka,AE_Dubai_AS42473,reharvest,1,0,206.027878,inf,inf,AS42473
+2026-12-16,KE,Chuka,AE_Dubai_AS57187,reharvest,1,0,205.91601,inf,inf,AS57187
+2026-12-16,KE,Chuka,AE_Dubai_AS215024,reharvest,1,0,293.853475,inf,inf,AS215024
+2026-12-16,KE,Chuka,DE_Frankfurt,reharvest,1,0,129.748679,inf,inf,AS12008
+2026-12-16,KE,Chuka,FR_Paris,reharvest,1,0,142.135178,inf,inf,AS12008
+2026-12-16,KE,Chuka,ES_Madrid,reharvest,1,0,159.993361,inf,inf,AS12008
+2026-12-16,ZA,Durban,PT_Sines,reharvest,2,0,197.018098,inf,inf,
+2026-12-16,ZA,Durban,PT_Lisbon,reharvest,3,2,199.689033,202.187195,202.187195,
+2026-12-16,ZA,Durban,GB_Slough,reharvest,3,3,169.887286,inf,inf,
+2026-12-16,ZA,Durban,NL_Amsterdam,reharvest,3,2,169.002057,169.800448,inf,
+2026-12-16,ZA,Durban,AE_Dubai,reharvest,3,2,276.107333,inf,inf,AS15412
+2026-12-16,ZA,Durban,AE_Dubai_AS15802,reharvest,3,2,276.819451,inf,inf,AS15802
+2026-12-16,ZA,Durban,AE_Dubai_AS3491,reharvest,3,0,351.692538,inf,inf,AS3491
+2026-12-16,ZA,Durban,AE_Dubai_AS42473,reharvest,3,3,280.459306,286.108276,286.108276,AS42473
+2026-12-16,ZA,Durban,AE_Dubai_AS57187,reharvest,3,2,277.280646,inf,inf,AS57187
+2026-12-16,ZA,Durban,AE_Dubai_AS215024,reharvest,3,3,273.303285,inf,inf,AS215024
+2026-12-16,ZA,Durban,DE_Frankfurt,reharvest,3,0,174.136274,inf,inf,AS12008
+2026-12-16,ZA,Durban,FR_Paris,reharvest,3,0,169.109932,inf,inf,AS12008
+2026-12-16,ZA,Durban,ES_Madrid,reharvest,3,0,184.464181,inf,inf,AS12008
+2026-12-16,ZA,Gqeberha,PT_Sines,reharvest,1,0,192.154873,inf,inf,
+2026-12-16,ZA,Gqeberha,PT_Lisbon,reharvest,1,1,184.880049,inf,inf,
+2026-12-16,ZA,Gqeberha,GB_Slough,reharvest,1,0,150.039262,inf,inf,
+2026-12-16,ZA,Gqeberha,NL_Amsterdam,reharvest,1,1,156.516035,inf,inf,
+2026-12-16,ZA,Gqeberha,AE_Dubai,reharvest,1,1,279.726325,inf,inf,AS15412
+2026-12-16,ZA,Gqeberha,AE_Dubai_AS15802,reharvest,1,1,256.197219,inf,inf,AS15802
+2026-12-16,ZA,Gqeberha,AE_Dubai_AS3491,reharvest,1,0,313.98357,inf,inf,AS3491
+2026-12-16,ZA,Gqeberha,AE_Dubai_AS42473,reharvest,1,1,264.703849,inf,inf,AS42473
+2026-12-16,ZA,Gqeberha,AE_Dubai_AS57187,reharvest,1,1,272.669849,inf,inf,AS57187
+2026-12-16,ZA,Gqeberha,AE_Dubai_AS215024,reharvest,1,0,340.738712,inf,inf,AS215024
+2026-12-16,ZA,Gqeberha,DE_Frankfurt,reharvest,1,0,161.663414,inf,inf,AS12008
+2026-12-16,ZA,Gqeberha,FR_Paris,reharvest,1,0,155.74971,inf,inf,AS12008
+2026-12-16,ZA,Gqeberha,ES_Madrid,reharvest,1,0,200.739716,inf,inf,AS12008
+2026-12-16,ZA,Johannesburg,PT_Sines,reharvest,9,4,130.94634,inf,inf,
+2026-12-16,ZA,Johannesburg,PT_Lisbon,reharvest,9,6,128.267059,154.898437,inf,
+2026-12-16,ZA,Johannesburg,GB_Slough,reharvest,9,4,153.865912,inf,inf,
+2026-12-16,ZA,Johannesburg,NL_Amsterdam,reharvest,9,5,163.905214,178.047045,inf,
+2026-12-16,ZA,Johannesburg,AE_Dubai,reharvest,9,3,260.514391,inf,inf,AS15412
+2026-12-16,ZA,Johannesburg,AE_Dubai_AS15802,reharvest,9,3,109.258761,362.496665,362.496665,AS15802
+2026-12-16,ZA,Johannesburg,AE_Dubai_AS3491,reharvest,9,0,300.748041,inf,inf,AS3491
+2026-12-16,ZA,Johannesburg,AE_Dubai_AS42473,reharvest,9,3,107.329668,inf,inf,AS42473
+2026-12-16,ZA,Johannesburg,AE_Dubai_AS57187,reharvest,9,2,107.263718,inf,inf,AS57187
+2026-12-16,ZA,Johannesburg,AE_Dubai_AS215024,reharvest,9,4,259.675418,inf,inf,AS215024
+2026-12-16,ZA,Johannesburg,DE_Frankfurt,reharvest,9,0,161.147096,inf,inf,AS12008
+2026-12-16,ZA,Johannesburg,FR_Paris,reharvest,9,0,156.284613,inf,inf,AS12008
+2026-12-16,ZA,Johannesburg,ES_Madrid,reharvest,9,0,154.42643,inf,inf,AS12008
+2026-12-16,NG,Kano,PT_Sines,reharvest,1,0,166.604667,inf,inf,
+2026-12-16,NG,Kano,PT_Lisbon,reharvest,1,0,156.092055,inf,inf,
+2026-12-16,NG,Kano,GB_Slough,reharvest,1,0,118.449984,inf,inf,
+2026-12-16,NG,Kano,NL_Amsterdam,reharvest,1,1,134.018075,inf,inf,
+2026-12-16,NG,Kano,AE_Dubai,reharvest,1,1,227.684419,inf,inf,AS15412
+2026-12-16,NG,Kano,AE_Dubai_AS15802,reharvest,1,1,307.563007,inf,inf,AS15802
+2026-12-16,NG,Kano,AE_Dubai_AS3491,reharvest,1,0,319.492801,inf,inf,AS3491
+2026-12-16,NG,Kano,AE_Dubai_AS42473,reharvest,1,1,310.090596,inf,inf,AS42473
+2026-12-16,NG,Kano,AE_Dubai_AS57187,reharvest,1,0,291.850476,inf,inf,AS57187
+2026-12-16,NG,Kano,AE_Dubai_AS215024,reharvest,1,0,278.308722,inf,inf,AS215024
+2026-12-16,NG,Kano,DE_Frankfurt,reharvest,1,0,131.425177,inf,inf,AS12008
+2026-12-16,NG,Kano,FR_Paris,reharvest,1,0,135.234643,inf,inf,AS12008
+2026-12-16,NG,Kano,ES_Madrid,reharvest,1,1,151.565003,inf,inf,AS12008
+2026-12-16,NG,Lagos,PT_Sines,reharvest,2,0,110.78335,inf,inf,
+2026-12-16,NG,Lagos,PT_Lisbon,reharvest,2,2,103.884215,inf,inf,
+2026-12-16,NG,Lagos,GB_Slough,reharvest,2,2,104.430308,inf,inf,
+2026-12-16,NG,Lagos,NL_Amsterdam,reharvest,2,2,110.747352,202.400632,inf,
+2026-12-16,NG,Lagos,AE_Dubai,reharvest,2,1,231.967373,inf,inf,AS15412
+2026-12-16,NG,Lagos,AE_Dubai_AS15802,reharvest,2,1,235.985385,inf,inf,AS15802
+2026-12-16,NG,Lagos,AE_Dubai_AS3491,reharvest,2,0,260.82405,inf,inf,AS3491
+2026-12-16,NG,Lagos,AE_Dubai_AS42473,reharvest,2,1,213.744695,inf,inf,AS42473
+2026-12-16,NG,Lagos,AE_Dubai_AS57187,reharvest,2,1,214.965942,inf,inf,AS57187
+2026-12-16,NG,Lagos,AE_Dubai_AS215024,reharvest,2,1,207.727714,inf,inf,AS215024
+2026-12-16,NG,Lagos,DE_Frankfurt,reharvest,2,0,114.49781,inf,inf,AS12008
+2026-12-16,NG,Lagos,FR_Paris,reharvest,2,0,108.712625,inf,inf,AS12008
+2026-12-16,NG,Lagos,ES_Madrid,reharvest,2,0,124.030184,inf,inf,AS12008
+2026-12-16,KE,Nairobi,PT_Sines,reharvest,3,1,174.690144,inf,inf,
+2026-12-16,KE,Nairobi,PT_Lisbon,reharvest,3,3,168.271902,191.397176,192.425969,
+2026-12-16,KE,Nairobi,GB_Slough,reharvest,3,2,143.969544,inf,inf,
+2026-12-16,KE,Nairobi,NL_Amsterdam,reharvest,3,2,131.177953,inf,inf,
+2026-12-16,KE,Nairobi,AE_Dubai,reharvest,3,2,258.907181,inf,inf,AS15412
+2026-12-16,KE,Nairobi,AE_Dubai_AS15802,reharvest,3,2,257.706073,inf,inf,AS15802
+2026-12-16,KE,Nairobi,AE_Dubai_AS3491,reharvest,3,0,243.041902,inf,inf,AS3491
+2026-12-16,KE,Nairobi,AE_Dubai_AS42473,reharvest,3,3,248.042784,inf,inf,AS42473
+2026-12-16,KE,Nairobi,AE_Dubai_AS57187,reharvest,3,1,257.538979,inf,inf,AS57187
+2026-12-16,KE,Nairobi,AE_Dubai_AS215024,reharvest,3,1,169.911882,inf,inf,AS215024
+2026-12-16,KE,Nairobi,DE_Frankfurt,reharvest,3,0,147.724189,inf,inf,AS12008
+2026-12-16,KE,Nairobi,FR_Paris,reharvest,3,0,144.37866,inf,inf,AS12008
+2026-12-16,KE,Nairobi,ES_Madrid,reharvest,3,1,159.749405,inf,inf,AS12008
+2026-12-16,ZA,Pretoria,PT_Sines,reharvest,1,0,134.125277,inf,inf,
+2026-12-16,ZA,Pretoria,PT_Lisbon,reharvest,1,0,129.110381,inf,inf,
+2026-12-16,ZA,Pretoria,GB_Slough,reharvest,1,0,162.131578,inf,inf,
+2026-12-16,ZA,Pretoria,NL_Amsterdam,reharvest,1,0,176.267719,inf,inf,
+2026-12-16,ZA,Pretoria,AE_Dubai,reharvest,1,1,269.615953,inf,inf,AS15412
+2026-12-16,ZA,Pretoria,AE_Dubai_AS15802,reharvest,1,1,267.707202,inf,inf,AS15802
+2026-12-16,ZA,Pretoria,AE_Dubai_AS3491,reharvest,1,0,339.040247,inf,inf,AS3491
+2026-12-16,ZA,Pretoria,AE_Dubai_AS42473,reharvest,1,1,263.124106,inf,inf,AS42473
+2026-12-16,ZA,Pretoria,AE_Dubai_AS57187,reharvest,1,0,268.446868,inf,inf,AS57187
+2026-12-16,ZA,Pretoria,AE_Dubai_AS215024,reharvest,1,0,247.53611,inf,inf,AS215024
+2026-12-16,ZA,Pretoria,DE_Frankfurt,reharvest,1,0,182.871994,inf,inf,AS12008
+2026-12-16,ZA,Pretoria,FR_Paris,reharvest,1,0,157.574237,inf,inf,AS12008
+2026-12-16,ZA,Pretoria,ES_Madrid,reharvest,1,0,137.779773,inf,inf,AS12008

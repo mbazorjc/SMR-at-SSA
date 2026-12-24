@@ -1,0 +1,37 @@
+document,passage
+M,\midrule Geregu & Abuja & 189.1 & 67.1 & 198.4 & 286.4 & 732 & 489 & 539 \\
+M,Geregu & Lagos & 372.0 & 67.1 & 206.0 & 294.0 & 457 & 259 & 78 \\
+M,"Duynefontein & Cape Town & 34.0 & 88.8 & 194.0 & 282.0 & 1,678 & 1,283 & 1,643 \\"
+M,"Thyspunt & Gqeberha & 84.5 & 88.8 & 196.1 & 284.1 & 1,602 & 1,220 & 1,516 \\"
+M,"Bantamsklip & Cape Town & 128.7 & 88.8 & 198.0 & 286.0 & 1,536 & 1,164 & 1,405 \\"
+M,Itu & Abuja & 434.9 & 67.1 & 208.6 & 296.6 & 362 & 180 & below zero \\
+M,"Lenya & Nairobi & 332.9 & 166.4 (135.0--187.0) & 208.5 & 296.5 & 3,971 (2,832--4,719) & 3,206 (2,251--3,834) & 3,632 (2,493--4,381) \\"
+M,"Lenya & Chuka & 396.0 & 166.4 (135.0--196.4) & 211.1 & 299.1 & 3,876 (2,737--4,968) & 3,126 (2,171--4,042) & 3,473 (2,334--4,564) \\"
+M,Buying two whole 300 MWe units lowers it by 19--50\%.
+M,"units with no buyer for the surplus lower the break-even by 19--21\% in Kenya, 24\% in South Africa and 33--50\% in Nigeria, for example from 3,971 to 3,206 USD/kW"
+M,"tariff, the break-even rises from 3,971 USD/kW at 12\% to 5,365 at 7\%, just short of 5,500, and to 6,078 at 5\%."
+M,"USD/kW at 12\% to 5,365 at 7\%, just short of 5,500, and to 6,078 at 5\%."
+M,"sides, the Nairobi value at the hourly tariff rises by 151 to 4,122 USD/kW."
+M,"A 60-year recovery period adds only 133 USD/kW at 12\% but 1,406 at 5\% for Nairobi."
+M,"A 60-year recovery period adds only 133 USD/kW at 12\% but 1,406 at 5\% for Nairobi."
+M,"One unit with local supply wins in 18 of the 22 combinations of city, tariff, backup rule and cost of"
+M,"halving or doubling the tie cost moves the break-even to 4,221 or 3,470 USD/kW, and a 100 MW hub, which carries the whole"
+M,"and a 100 MW hub, which carries the whole tie alone, lowers it to 2,970."
+M,"Building for 107 months instead of 43 removes 1,137 USD/kW."
+M,"When the hub can choose its city, no reactor is selected in 80 economic cases, whether untested network paths are admitted"
+M,"Lenya then supplies all 300 MW to Nairobi in 9 of the 40 one-path cases, all with the Advanced reactor and a cost"
+M,"With whole units it is selected in 6 of the 40, at 7\% or less, as one unit carrying 179"
+M,\midrule Admitted & 1 & Lagos (32) & 32 & no \\
+M,\midrule Admitted & 1 & Lagos (32) & 32 & no \\
+M,\midrule Admitted & 1 & Lagos (32) & 32 & no \\
+M,"& 2 & Cape Town alone (10), with Durban (9), with Lagos (9) & 28 & no \\"
+M,"counted as separate, a two-path hub at Nairobi would be feasible in 28 of 32 cells and Lenya would be selected in the same"
+M,"excluded, Lenya would supply a 150 MW second hub at Nairobi in 2 of 28 cells in 6 of the 40 cases, with continuous capacity only."
+S,"for 180 supply solutions we removed each element in turn (424 losses) for all 8,760 hours and dispatched what"
+S,"In total 216 programmes were solved, all to optimality."
+M,"tested 128 land points on a 0.5 km grid within 5 km of it: 99\% meet the 16 km limit at the 2019 density and 73\% at the density grown to 2026, but only 25\%"
+M,"density and 73\% at the density grown to 2026, but only 25\% and 11\% meet the 3.2 km limit (Supplement S1)."
+M,We tested 128 land points on a 0.5 km grid within 5 km of it: 99\%
+M,"USD per year per 100 MW IT, and Lenya's break-even would fall to 1,554 USD/kW, as low as in South Africa."
+M,"At that price, a hub with its own standby turbine would pay 130.7 million USD per year per 100 MW IT, and Lenya's"
+M,rate of 4.9\% would leave the load unserved for about 72 hours a year.

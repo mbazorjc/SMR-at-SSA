@@ -1,0 +1,5 @@
+benchmark,case,local_musd,breakeven
+geothermal+grid backup,Advanced,99.8246768306477,1553.6240281830278
+geothermal+grid backup,Moderate,99.8246768306477,1280.5058740713048
+geothermal+standby CT,Advanced,130.73300916975649,1553.6240281830271
+geothermal+standby CT,Moderate,130.73300916975649,1280.5058740713043

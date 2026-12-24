@@ -1,0 +1,241 @@
+hub_region,reactor_case,wacc,ke_tariff,grid_credit,nu,feasible_cells,cells_with_reactor,hubs,reactor_sites,reactor_mw_max
+free,Advanced,0.05,tou,True,1,32,0,Lagos,,0.0
+free,Advanced,0.05,tou,True,2,32,0,Abuja,,0.0
+free,Advanced,0.05,tou,False,1,32,0,Lagos,,0.0
+free,Advanced,0.05,tou,False,2,32,0,Abuja,,0.0
+free,Advanced,0.05,peak,True,1,32,0,Lagos,,0.0
+free,Advanced,0.05,peak,True,2,32,0,Abuja,,0.0
+free,Advanced,0.05,peak,False,1,32,0,Lagos,,0.0
+free,Advanced,0.05,peak,False,2,32,0,Abuja,,0.0
+free,Advanced,0.07,tou,True,1,32,0,Lagos,,0.0
+free,Advanced,0.07,tou,True,2,32,0,Abuja,,0.0
+free,Advanced,0.07,tou,False,1,32,0,Lagos,,0.0
+free,Advanced,0.07,tou,False,2,32,0,Abuja,,0.0
+free,Advanced,0.07,peak,True,1,32,0,Lagos,,0.0
+free,Advanced,0.07,peak,True,2,32,0,Abuja,,0.0
+free,Advanced,0.07,peak,False,1,32,0,Lagos,,0.0
+free,Advanced,0.07,peak,False,2,32,0,Abuja,,0.0
+free,Advanced,0.0875,tou,True,1,32,0,Lagos,,0.0
+free,Advanced,0.0875,tou,True,2,32,0,Abuja,,0.0
+free,Advanced,0.0875,tou,False,1,32,0,Lagos,,0.0
+free,Advanced,0.0875,tou,False,2,32,0,Abuja,,0.0
+free,Advanced,0.0875,peak,True,1,32,0,Lagos,,0.0
+free,Advanced,0.0875,peak,True,2,32,0,Abuja,,0.0
+free,Advanced,0.0875,peak,False,1,32,0,Lagos,,0.0
+free,Advanced,0.0875,peak,False,2,32,0,Abuja,,0.0
+free,Advanced,0.1,tou,True,1,32,0,Lagos,,0.0
+free,Advanced,0.1,tou,True,2,32,0,Abuja,,0.0
+free,Advanced,0.1,tou,False,1,32,0,Lagos,,0.0
+free,Advanced,0.1,tou,False,2,32,0,Abuja,,0.0
+free,Advanced,0.1,peak,True,1,32,0,Lagos,,0.0
+free,Advanced,0.1,peak,True,2,32,0,Abuja,,0.0
+free,Advanced,0.1,peak,False,1,32,0,Lagos,,0.0
+free,Advanced,0.1,peak,False,2,32,0,Abuja,,0.0
+free,Advanced,0.12,tou,True,1,32,0,Lagos,,0.0
+free,Advanced,0.12,tou,True,2,32,0,Abuja,,0.0
+free,Advanced,0.12,tou,False,1,32,0,Lagos,,0.0
+free,Advanced,0.12,tou,False,2,32,0,Abuja,,0.0
+free,Advanced,0.12,peak,True,1,32,0,Lagos,,0.0
+free,Advanced,0.12,peak,True,2,32,0,Abuja,,0.0
+free,Advanced,0.12,peak,False,1,32,0,Lagos,,0.0
+free,Advanced,0.12,peak,False,2,32,0,Abuja,,0.0
+free,Moderate,0.05,tou,True,1,32,0,Lagos,,0.0
+free,Moderate,0.05,tou,True,2,32,0,Abuja,,0.0
+free,Moderate,0.05,tou,False,1,32,0,Lagos,,0.0
+free,Moderate,0.05,tou,False,2,32,0,Abuja,,0.0
+free,Moderate,0.05,peak,True,1,32,0,Lagos,,0.0
+free,Moderate,0.05,peak,True,2,32,0,Abuja,,0.0
+free,Moderate,0.05,peak,False,1,32,0,Lagos,,0.0
+free,Moderate,0.05,peak,False,2,32,0,Abuja,,0.0
+free,Moderate,0.07,tou,True,1,32,0,Lagos,,0.0
+free,Moderate,0.07,tou,True,2,32,0,Abuja,,0.0
+free,Moderate,0.07,tou,False,1,32,0,Lagos,,0.0
+free,Moderate,0.07,tou,False,2,32,0,Abuja,,0.0
+free,Moderate,0.07,peak,True,1,32,0,Lagos,,0.0
+free,Moderate,0.07,peak,True,2,32,0,Abuja,,0.0
+free,Moderate,0.07,peak,False,1,32,0,Lagos,,0.0
+free,Moderate,0.07,peak,False,2,32,0,Abuja,,0.0
+free,Moderate,0.0875,tou,True,1,32,0,Lagos,,0.0
+free,Moderate,0.0875,tou,True,2,32,0,Abuja,,0.0
+free,Moderate,0.0875,tou,False,1,32,0,Lagos,,0.0
+free,Moderate,0.0875,tou,False,2,32,0,Abuja,,0.0
+free,Moderate,0.0875,peak,True,1,32,0,Lagos,,0.0
+free,Moderate,0.0875,peak,True,2,32,0,Abuja,,0.0
+free,Moderate,0.0875,peak,False,1,32,0,Lagos,,0.0
+free,Moderate,0.0875,peak,False,2,32,0,Abuja,,0.0
+free,Moderate,0.1,tou,True,1,32,0,Lagos,,0.0
+free,Moderate,0.1,tou,True,2,32,0,Abuja,,0.0
+free,Moderate,0.1,tou,False,1,32,0,Lagos,,0.0
+free,Moderate,0.1,tou,False,2,32,0,Abuja,,0.0
+free,Moderate,0.1,peak,True,1,32,0,Lagos,,0.0
+free,Moderate,0.1,peak,True,2,32,0,Abuja,,0.0
+free,Moderate,0.1,peak,False,1,32,0,Lagos,,0.0
+free,Moderate,0.1,peak,False,2,32,0,Abuja,,0.0
+free,Moderate,0.12,tou,True,1,32,0,Lagos,,0.0
+free,Moderate,0.12,tou,True,2,32,0,Abuja,,0.0
+free,Moderate,0.12,tou,False,1,32,0,Lagos,,0.0
+free,Moderate,0.12,tou,False,2,32,0,Abuja,,0.0
+free,Moderate,0.12,peak,True,1,32,0,Lagos,,0.0
+free,Moderate,0.12,peak,True,2,32,0,Abuja,,0.0
+free,Moderate,0.12,peak,False,1,32,0,Lagos,,0.0
+free,Moderate,0.12,peak,False,2,32,0,Abuja,,0.0
+NG,Advanced,0.05,tou,True,1,32,0,Lagos,,0.0
+NG,Advanced,0.05,tou,True,2,32,0,Abuja,,0.0
+NG,Advanced,0.05,tou,False,1,32,0,Lagos,,0.0
+NG,Advanced,0.05,tou,False,2,32,0,Abuja,,0.0
+NG,Advanced,0.07,tou,True,1,32,0,Lagos,,0.0
+NG,Advanced,0.07,tou,True,2,32,0,Abuja,,0.0
+NG,Advanced,0.07,tou,False,1,32,0,Lagos,,0.0
+NG,Advanced,0.07,tou,False,2,32,0,Abuja,,0.0
+NG,Advanced,0.0875,tou,True,1,32,0,Lagos,,0.0
+NG,Advanced,0.0875,tou,True,2,32,0,Abuja,,0.0
+NG,Advanced,0.0875,tou,False,1,32,0,Lagos,,0.0
+NG,Advanced,0.0875,tou,False,2,32,0,Abuja,,0.0
+NG,Advanced,0.1,tou,True,1,32,0,Lagos,,0.0
+NG,Advanced,0.1,tou,True,2,32,0,Abuja,,0.0
+NG,Advanced,0.1,tou,False,1,32,0,Lagos,,0.0
+NG,Advanced,0.1,tou,False,2,32,0,Abuja,,0.0
+NG,Advanced,0.12,tou,True,1,32,0,Lagos,,0.0
+NG,Advanced,0.12,tou,True,2,32,0,Abuja,,0.0
+NG,Advanced,0.12,tou,False,1,32,0,Lagos,,0.0
+NG,Advanced,0.12,tou,False,2,32,0,Abuja,,0.0
+NG,Moderate,0.05,tou,True,1,32,0,Lagos,,0.0
+NG,Moderate,0.05,tou,True,2,32,0,Abuja,,0.0
+NG,Moderate,0.05,tou,False,1,32,0,Lagos,,0.0
+NG,Moderate,0.05,tou,False,2,32,0,Abuja,,0.0
+NG,Moderate,0.07,tou,True,1,32,0,Lagos,,0.0
+NG,Moderate,0.07,tou,True,2,32,0,Abuja,,0.0
+NG,Moderate,0.07,tou,False,1,32,0,Lagos,,0.0
+NG,Moderate,0.07,tou,False,2,32,0,Abuja,,0.0
+NG,Moderate,0.0875,tou,True,1,32,0,Lagos,,0.0
+NG,Moderate,0.0875,tou,True,2,32,0,Abuja,,0.0
+NG,Moderate,0.0875,tou,False,1,32,0,Lagos,,0.0
+NG,Moderate,0.0875,tou,False,2,32,0,Abuja,,0.0
+NG,Moderate,0.1,tou,True,1,32,0,Lagos,,0.0
+NG,Moderate,0.1,tou,True,2,32,0,Abuja,,0.0
+NG,Moderate,0.1,tou,False,1,32,0,Lagos,,0.0
+NG,Moderate,0.1,tou,False,2,32,0,Abuja,,0.0
+NG,Moderate,0.12,tou,True,1,32,0,Lagos,,0.0
+NG,Moderate,0.12,tou,True,2,32,0,Abuja,,0.0
+NG,Moderate,0.12,tou,False,1,32,0,Lagos,,0.0
+NG,Moderate,0.12,tou,False,2,32,0,Abuja,,0.0
+KE,Advanced,0.05,tou,True,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.05,tou,True,2,0,0,,,
+KE,Advanced,0.05,tou,False,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.05,tou,False,2,0,0,,,
+KE,Advanced,0.05,peak,True,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.05,peak,True,2,0,0,,,
+KE,Advanced,0.05,peak,False,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.05,peak,False,2,0,0,,,
+KE,Advanced,0.07,tou,True,1,32,0,Nairobi,,0.0
+KE,Advanced,0.07,tou,True,2,0,0,,,
+KE,Advanced,0.07,tou,False,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.07,tou,False,2,0,0,,,
+KE,Advanced,0.07,peak,True,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.07,peak,True,2,0,0,,,
+KE,Advanced,0.07,peak,False,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.07,peak,False,2,0,0,,,
+KE,Advanced,0.0875,tou,True,1,32,0,Nairobi,,0.0
+KE,Advanced,0.0875,tou,True,2,0,0,,,
+KE,Advanced,0.0875,tou,False,1,32,0,Nairobi,,0.0
+KE,Advanced,0.0875,tou,False,2,0,0,,,
+KE,Advanced,0.0875,peak,True,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.0875,peak,True,2,0,0,,,
+KE,Advanced,0.0875,peak,False,1,32,32,Nairobi,Lenya,300.0
+KE,Advanced,0.0875,peak,False,2,0,0,,,
+KE,Advanced,0.1,tou,True,1,32,0,Nairobi,,0.0
+KE,Advanced,0.1,tou,True,2,0,0,,,
+KE,Advanced,0.1,tou,False,1,32,0,Nairobi,,0.0
+KE,Advanced,0.1,tou,False,2,0,0,,,
+KE,Advanced,0.1,peak,True,1,32,0,Nairobi,,0.0
+KE,Advanced,0.1,peak,True,2,0,0,,,
+KE,Advanced,0.1,peak,False,1,32,0,Nairobi,,0.0
+KE,Advanced,0.1,peak,False,2,0,0,,,
+KE,Advanced,0.12,tou,True,1,32,0,Nairobi,,0.0
+KE,Advanced,0.12,tou,True,2,0,0,,,
+KE,Advanced,0.12,tou,False,1,32,0,Nairobi,,0.0
+KE,Advanced,0.12,tou,False,2,0,0,,,
+KE,Advanced,0.12,peak,True,1,32,0,Nairobi,,0.0
+KE,Advanced,0.12,peak,True,2,0,0,,,
+KE,Advanced,0.12,peak,False,1,32,0,Nairobi,,0.0
+KE,Advanced,0.12,peak,False,2,0,0,,,
+KE,Moderate,0.05,tou,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.05,tou,True,2,0,0,,,
+KE,Moderate,0.05,tou,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.05,tou,False,2,0,0,,,
+KE,Moderate,0.05,peak,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.05,peak,True,2,0,0,,,
+KE,Moderate,0.05,peak,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.05,peak,False,2,0,0,,,
+KE,Moderate,0.07,tou,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.07,tou,True,2,0,0,,,
+KE,Moderate,0.07,tou,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.07,tou,False,2,0,0,,,
+KE,Moderate,0.07,peak,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.07,peak,True,2,0,0,,,
+KE,Moderate,0.07,peak,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.07,peak,False,2,0,0,,,
+KE,Moderate,0.0875,tou,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.0875,tou,True,2,0,0,,,
+KE,Moderate,0.0875,tou,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.0875,tou,False,2,0,0,,,
+KE,Moderate,0.0875,peak,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.0875,peak,True,2,0,0,,,
+KE,Moderate,0.0875,peak,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.0875,peak,False,2,0,0,,,
+KE,Moderate,0.1,tou,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.1,tou,True,2,0,0,,,
+KE,Moderate,0.1,tou,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.1,tou,False,2,0,0,,,
+KE,Moderate,0.1,peak,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.1,peak,True,2,0,0,,,
+KE,Moderate,0.1,peak,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.1,peak,False,2,0,0,,,
+KE,Moderate,0.12,tou,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.12,tou,True,2,0,0,,,
+KE,Moderate,0.12,tou,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.12,tou,False,2,0,0,,,
+KE,Moderate,0.12,peak,True,1,32,0,Nairobi,,0.0
+KE,Moderate,0.12,peak,True,2,0,0,,,
+KE,Moderate,0.12,peak,False,1,32,0,Nairobi,,0.0
+KE,Moderate,0.12,peak,False,2,0,0,,,
+ZA,Advanced,0.05,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.05,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.05,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.05,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.07,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.07,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.07,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.07,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.0875,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.0875,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.0875,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.0875,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.1,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.1,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.1,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.1,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.12,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.12,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Advanced,0.12,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Advanced,0.12,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.05,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.05,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.05,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.05,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.07,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.07,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.07,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.07,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.0875,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.0875,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.0875,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.0875,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.1,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.1,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.1,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.1,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.12,tou,True,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.12,tou,True,2,32,0,Cape Town; Durban; Pretoria,,0.0
+ZA,Moderate,0.12,tou,False,1,32,0,Cape Town; Gqeberha,,0.0
+ZA,Moderate,0.12,tou,False,2,32,0,Cape Town; Durban; Pretoria,,0.0

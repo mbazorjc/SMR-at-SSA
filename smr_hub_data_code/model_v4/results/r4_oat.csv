@@ -1,0 +1,26 @@
+pair,parameter,be_low,be_high,low_value,high_value
+Lenya-Nairobi,base,3970.5651617563144,3970.5651617563144,,
+Lenya-Nairobi,cost of capital,6077.52803573105,3055.5544310282085,0.05,0.156
+Lenya-Nairobi,tariff (off-peak all hours; peak all hours),2831.8644067862424,4719.403847168837,offpeak,peak
+Lenya-Nairobi,tie cost multiplier,4220.691858930035,3470.311767408873,0.5,2.0
+Lenya-Nairobi,hub size MW IT,2970.0583730614317,4170.66651949529,100.0,500.0
+Lenya-Nairobi,recovery years,3970.5651617563144,4103.094383485664,30,60
+Lenya-Nairobi,"grid as backup (0 no,1 yes)",4121.829896559825,3970.5651617563144,0,1
+Lenya-Nairobi,reactor availability,3562.7281758365234,4072.524408236262,0.85,0.95
+Lenya-Nairobi,construction months,3970.5651617563144,2833.0940252937403,43,107
+Geregu-Abuja,base,731.7301703561176,731.7301703561176,,
+Geregu-Abuja,cost of capital,668.3360497662347,719.4326036636395,0.05,0.156
+Geregu-Abuja,tie cost multiplier,873.8117517185406,447.5670076312718,0.5,2.0
+Geregu-Abuja,hub size MW IT,163.40384490642583,845.395435446056,100.0,500.0
+Geregu-Abuja,recovery years,731.7301703561176,756.1538042829023,30,60
+Geregu-Abuja,"grid as backup (0 no,1 yes)",731.7301703561176,731.7301703561176,0,1
+Geregu-Abuja,reactor availability,602.5026460621502,764.0370514296094,0.85,0.95
+Geregu-Abuja,construction months,731.7301703561176,522.1071281565628,43,107
+Duynefontein-Cape Town,base,1678.0948438118896,1678.0948438118896,,
+Duynefontein-Cape Town,cost of capital,2468.116223729854,1465.8251334408444,0.05,0.156
+Duynefontein-Cape Town,tie cost multiplier,1703.6409768966193,1627.0025776424304,0.5,2.0
+Duynefontein-Cape Town,hub size MW IT,1575.910311472971,1698.5317502796736,100.0,500.0
+Duynefontein-Cape Town,recovery years,1678.0948438118896,1734.1061657719229,30,60
+Duynefontein-Cape Town,"grid as backup (0 no,1 yes)",1678.0948438118899,1678.0948438118896,0,1
+Duynefontein-Cape Town,reactor availability,1467.4596056722644,1730.7536533467958,0.85,0.95
+Duynefontein-Cape Town,construction months,1678.0948438118896,1197.3611519264814,43,107

@@ -1,0 +1,9 @@
+cc,cluster,n_landings,cables,nearest_anchor_km,anchors_25km,probes_25km,n_cables,has_2africa,only_2africa
+KE,Mombasa / Nyali / Mtwapa,3,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),310.1804647278883,0,2,9,True,False
+NG,Kwa Ibo,1,2Africa,203.8113235026136,0,0,1,True,True
+NG,Lagos,1,2Africa; Africa Coast to Europe (ACE); Equiano; Glo-1; MainOne; Nigeria Cameroon Submarine Cable System (NCSCS); SAT-3/WASC; West Africa Cable System (WACS),9.90485363175056,2,11,8,True,False
+ZA,Duynefontein / Melkbosstrand / Cape Town,3,2Africa; Africa Coast to Europe (ACE); Equiano; Project Waterworth; SAFE; SAT-3/WASC,0.8964036086176529,8,54,6,True,False
+ZA,Gqeberha,1,2Africa,4.828697688435054,1,3,1,True,True
+ZA,Mtunzini,1,Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); ReuNION; SAFE; SEACOM/Tata TGN-Eurasia,109.3934787444511,0,0,5,False,False
+ZA,Umbogintwini / Amanzimtoti,2,2Africa; Meltingpot Indianoceanic Submarine System (METISS); Project Waterworth; T3; Umoja,28.388988855494105,0,3,5,True,False
+ZA,Yzerfontein,1,2Africa; West Africa Cable System (WACS),68.33971868763342,0,0,2,True,False

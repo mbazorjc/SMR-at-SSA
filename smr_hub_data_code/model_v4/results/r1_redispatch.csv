@@ -1,0 +1,425 @@
+city,level,wacc,gas,tariff,element_lost,hours_short,unserved_mwh,min_margin_mw
+Nairobi,N1,0.05,,peak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.05,,peak,wind,0,0.0,156.0
+Nairobi,N1,0.05,,peak,grid,0,0.0,0.0
+Nairobi,N1,0.05,,tou,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.05,,tou,wind,0,0.0,156.0
+Nairobi,N1,0.05,,tou,grid,0,0.0,0.0
+Nairobi,N1,0.05,,offpeak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.05,,offpeak,wind,0,0.0,156.0
+Nairobi,N1,0.05,,offpeak,grid,0,0.0,0.0
+Chuka,N1,0.05,,peak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.05,,peak,wind,0,0.0,156.0
+Chuka,N1,0.05,,peak,grid,0,0.0,0.0
+Chuka,N1,0.05,,tou,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.05,,tou,wind,0,0.0,156.0
+Chuka,N1,0.05,,tou,grid,0,0.0,0.0
+Chuka,N1,0.05,,offpeak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.05,,offpeak,grid,0,0.0,0.0
+Abuja,N1,0.05,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,2.98,-,grid,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.05,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.05,2.98,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1,0.05,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.05,5.25,-,grid,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.05,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.05,5.25,-,gas/standby CT,0,0.0,0.0
+Gqeberha,N1,0.05,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1,0.05,5.25,-,grid,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.05,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.05,5.25,-,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.07,,peak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.07,,peak,wind,0,0.0,156.0
+Nairobi,N1,0.07,,peak,grid,0,0.0,0.0
+Nairobi,N1,0.07,,tou,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.07,,tou,wind,0,0.0,156.0
+Nairobi,N1,0.07,,tou,grid,0,0.0,0.0
+Nairobi,N1,0.07,,offpeak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.07,,offpeak,wind,0,0.0,156.0
+Nairobi,N1,0.07,,offpeak,grid,0,0.0,0.0
+Chuka,N1,0.07,,peak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.07,,peak,wind,0,0.0,156.0
+Chuka,N1,0.07,,peak,grid,0,0.0,0.0
+Chuka,N1,0.07,,tou,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.07,,tou,wind,0,0.0,156.0
+Chuka,N1,0.07,,tou,grid,0,0.0,0.0
+Chuka,N1,0.07,,offpeak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.07,,offpeak,grid,0,0.0,0.0
+Abuja,N1,0.07,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1,0.07,2.98,-,grid,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.07,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.07,2.98,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1,0.07,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.07,5.25,-,grid,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.07,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.07,5.25,-,gas/standby CT,0,0.0,0.0
+Gqeberha,N1,0.07,5.25,-,gas CC,0,0.0,-2.842170943040401e-14
+Gqeberha,N1,0.07,5.25,-,grid,0,0.0,-2.842170943040401e-14
+Gqeberha,N1_gridnotfirm,0.07,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.07,5.25,-,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.0875,,peak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.0875,,peak,wind,0,0.0,156.0
+Nairobi,N1,0.0875,,peak,grid,0,0.0,0.0
+Nairobi,N1,0.0875,,tou,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.0875,,tou,wind,0,0.0,156.0
+Nairobi,N1,0.0875,,tou,grid,0,0.0,0.0
+Nairobi,N1,0.0875,,offpeak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.0875,,offpeak,grid,0,0.0,0.0
+Chuka,N1,0.0875,,peak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.0875,,peak,wind,0,0.0,156.0
+Chuka,N1,0.0875,,peak,grid,0,0.0,0.0
+Chuka,N1,0.0875,,tou,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.0875,,tou,grid,0,0.0,0.0
+Chuka,N1,0.0875,,offpeak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.0875,,offpeak,grid,0,0.0,0.0
+Abuja,N1,0.0875,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1,0.0875,2.98,-,grid,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.0875,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.0875,2.98,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1,0.0875,5.25,-,gas CC,0,0.0,2.842170943040401e-14
+Cape Town,N1,0.0875,5.25,-,grid,0,0.0,2.842170943040401e-14
+Cape Town,N1_gridnotfirm,0.0875,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.0875,5.25,-,gas/standby CT,0,0.0,0.0
+Gqeberha,N1,0.0875,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1,0.0875,5.25,-,grid,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.0875,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.0875,5.25,-,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.1,,peak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.1,,peak,wind,0,0.0,156.0
+Nairobi,N1,0.1,,peak,grid,0,0.0,0.0
+Nairobi,N1,0.1,,tou,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.1,,tou,wind,0,0.0,156.0
+Nairobi,N1,0.1,,tou,grid,0,0.0,0.0
+Nairobi,N1,0.1,,offpeak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.1,,offpeak,grid,0,0.0,0.0
+Chuka,N1,0.1,,peak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.1,,peak,grid,0,0.0,0.0
+Chuka,N1,0.1,,tou,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.1,,tou,grid,0,0.0,0.0
+Chuka,N1,0.1,,offpeak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.1,,offpeak,grid,0,0.0,0.0
+Abuja,N1,0.1,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,2.98,-,grid,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.1,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.1,2.98,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1,0.1,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.1,5.25,-,grid,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.1,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.1,5.25,-,gas/standby CT,0,0.0,0.0
+Gqeberha,N1,0.1,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1,0.1,5.25,-,grid,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.1,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.1,5.25,-,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.12,,peak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.12,,peak,wind,0,0.0,156.0
+Nairobi,N1,0.12,,peak,grid,0,0.0,0.0
+Nairobi,N1,0.12,,tou,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.12,,tou,grid,0,0.0,0.0
+Nairobi,N1,0.12,,offpeak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.12,,offpeak,grid,0,0.0,0.0
+Chuka,N1,0.12,,peak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.12,,peak,grid,0,0.0,0.0
+Chuka,N1,0.12,,tou,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.12,,tou,grid,0,0.0,0.0
+Chuka,N1,0.12,,offpeak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.12,,offpeak,grid,0,0.0,0.0
+Abuja,N1,0.12,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,2.98,-,grid,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,2.98,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1,0.12,5.25,-,gas CC,0,0.0,-2.842170943040401e-14
+Cape Town,N1,0.12,5.25,-,grid,0,0.0,-2.842170943040401e-14
+Cape Town,N1_gridnotfirm,0.12,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,5.25,-,gas/standby CT,0,0.0,0.0
+Gqeberha,N1,0.12,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1,0.12,5.25,-,grid,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.12,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.12,5.25,-,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.156,,peak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.156,,peak,grid,0,0.0,0.0
+Nairobi,N1,0.156,,tou,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.156,,tou,grid,0,0.0,0.0
+Nairobi,N1,0.156,,offpeak,gas/standby CT,0,0.0,0.0
+Nairobi,N1,0.156,,offpeak,grid,0,0.0,0.0
+Chuka,N1,0.156,,peak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.156,,peak,grid,0,0.0,0.0
+Chuka,N1,0.156,,tou,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.156,,tou,grid,0,0.0,0.0
+Chuka,N1,0.156,,offpeak,gas/standby CT,0,0.0,0.0
+Chuka,N1,0.156,,offpeak,grid,0,0.0,0.0
+Abuja,N1,0.156,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,2.98,-,grid,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.156,2.98,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.156,2.98,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1,0.156,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,5.25,-,grid,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.156,5.25,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.156,5.25,-,gas/standby CT,0,0.0,0.0
+Gqeberha,N1,0.156,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1,0.156,5.25,-,grid,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.156,5.25,-,gas CC,0,0.0,0.0
+Gqeberha,N1_gridnotfirm,0.156,5.25,-,gas/standby CT,0,0.0,0.0
+Abuja,N1,0.05,2.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,2.0,-,grid,0,0.0,0.0
+Abuja,N1,0.05,4.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,4.0,-,grid,0,0.0,0.0
+Abuja,N1,0.05,6.0,-,gas CC,0,0.0,-8.526512829121202e-14
+Abuja,N1,0.05,6.0,-,grid,0,0.0,-8.526512829121202e-14
+Abuja,N1,0.05,8.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,8.0,-,grid,0,0.0,0.0
+Abuja,N1,0.05,10.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,10.0,-,grid,0,0.0,0.0
+Abuja,N1,0.05,12.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,12.0,-,grid,0,0.0,0.0
+Abuja,N1,0.05,15.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,15.0,-,grid,0,0.0,0.0
+Abuja,N1,0.05,20.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.05,20.0,-,grid,0,0.0,0.0
+Abuja,N1,0.05,25.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1,0.05,25.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,2.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.05,2.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,4.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.05,4.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,6.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.05,6.0,-,gas/standby CT,0,0.0,139.89473684210526
+Cape Town,N1,0.05,6.0,-,wind,0,0.0,147.9473684210526
+Cape Town,N1,0.05,6.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,8.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.05,8.0,-,gas/standby CT,0,0.0,136.00441988950274
+Cape Town,N1,0.05,8.0,-,wind,0,0.0,146.00220994475137
+Cape Town,N1,0.05,8.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,10.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.05,10.0,-,gas/standby CT,0,0.0,130.83274021352315
+Cape Town,N1,0.05,10.0,-,wind,0,0.0,143.41637010676158
+Cape Town,N1,0.05,10.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,12.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.05,12.0,-,gas/standby CT,0,0.0,131.008760951189
+Cape Town,N1,0.05,12.0,-,wind,0,0.0,143.50438047559453
+Cape Town,N1,0.05,12.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,15.0,-,gas CC,0,0.0,26.917647058823547
+Cape Town,N1,0.05,15.0,-,gas/standby CT,0,0.0,120.51764705882351
+Cape Town,N1,0.05,15.0,-,wind,0,0.0,151.71764705882356
+Cape Town,N1,0.05,15.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,20.0,-,gas CC,0,0.0,101.3261163734777
+Cape Town,N1,0.05,20.0,-,gas/standby CT,0,0.0,52.985115020297684
+Cape Town,N1,0.05,20.0,-,wind,0,0.0,155.1556156968877
+Cape Town,N1,0.05,20.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.05,25.0,-,gas CC,0,0.0,70.77384196185284
+Cape Town,N1,0.05,25.0,-,gas/standby CT,0,0.0,84.80108991825614
+Cape Town,N1,0.05,25.0,-,wind,0,0.0,155.78746594005452
+Cape Town,N1,0.05,25.0,-,grid,0,0.0,0.0
+Abuja,N1,0.07,2.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.07,2.0,-,grid,0,0.0,0.0
+Abuja,N1,0.07,4.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.07,4.0,-,grid,0,0.0,0.0
+Abuja,N1,0.07,6.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.07,6.0,-,grid,0,0.0,0.0
+Abuja,N1,0.07,8.0,-,gas CC,0,0.0,-5.684341886080802e-14
+Abuja,N1,0.07,8.0,-,grid,0,0.0,-5.684341886080802e-14
+Abuja,N1,0.07,10.0,-,gas CC,0,0.0,-2.842170943040401e-14
+Abuja,N1,0.07,10.0,-,grid,0,0.0,-2.842170943040401e-14
+Abuja,N1,0.07,12.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.07,12.0,-,grid,0,0.0,0.0
+Abuja,N1,0.07,15.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.07,15.0,-,grid,0,0.0,0.0
+Abuja,N1,0.07,20.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.07,20.0,-,grid,0,0.0,0.0
+Abuja,N1,0.07,25.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1,0.07,25.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,2.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.07,2.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,4.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.07,4.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,6.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.07,6.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,8.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.07,8.0,-,gas/standby CT,0,0.0,135.50364963503648
+Cape Town,N1,0.07,8.0,-,wind,0,0.0,145.75182481751824
+Cape Town,N1,0.07,8.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,10.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.07,10.0,-,gas/standby CT,0,0.0,130.8609271523179
+Cape Town,N1,0.07,10.0,-,wind,0,0.0,143.43046357615896
+Cape Town,N1,0.07,10.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,12.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.07,12.0,-,gas/standby CT,0,0.0,131.28358208955223
+Cape Town,N1,0.07,12.0,-,wind,0,0.0,143.64179104477614
+Cape Town,N1,0.07,12.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,15.0,-,gas CC,0,0.0,29.3428571428571
+Cape Town,N1,0.07,15.0,-,gas/standby CT,0,0.0,118.85714285714289
+Cape Town,N1,0.07,15.0,-,wind,0,0.0,152.10000000000002
+Cape Town,N1,0.07,15.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,20.0,-,gas CC,0,0.0,112.00492610837438
+Cape Town,N1,0.07,20.0,-,gas/standby CT,0,0.0,42.458128078817765
+Cape Town,N1,0.07,20.0,-,wind,0,0.0,155.23152709359607
+Cape Town,N1,0.07,20.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.07,25.0,-,gas CC,0,0.0,81.66831683168317
+Cape Town,N1,0.07,25.0,-,gas/standby CT,0,0.0,73.94554455445547
+Cape Town,N1,0.07,25.0,-,wind,0,0.0,155.80693069306932
+Cape Town,N1,0.07,25.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,2.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,2.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,4.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,4.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,6.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,6.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,8.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,8.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,10.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,10.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,12.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,12.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,15.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,15.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,20.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.1,20.0,-,grid,0,0.0,0.0
+Abuja,N1,0.1,25.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1,0.1,25.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.1,2.0,-,gas CC,0,0.0,2.842170943040401e-14
+Cape Town,N1,0.1,2.0,-,grid,0,0.0,2.842170943040401e-14
+Cape Town,N1,0.1,4.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.1,4.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.1,6.0,-,gas CC,0,0.0,2.842170943040401e-14
+Cape Town,N1,0.1,6.0,-,grid,0,0.0,2.842170943040401e-14
+Cape Town,N1,0.1,8.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.1,8.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.1,10.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.1,10.0,-,gas/standby CT,0,0.0,129.12
+Cape Town,N1,0.1,10.0,-,wind,0,0.0,142.56
+Cape Town,N1,0.1,10.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.1,12.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.1,12.0,-,gas/standby CT,0,0.0,130.05473684210529
+Cape Town,N1,0.1,12.0,-,wind,0,0.0,143.02736842105264
+Cape Town,N1,0.1,12.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.1,15.0,-,gas CC,0,0.0,38.02816901408451
+Cape Town,N1,0.1,15.0,-,gas/standby CT,0,0.0,110.87323943661977
+Cape Town,N1,0.1,15.0,-,wind,0,0.0,152.45070422535213
+Cape Town,N1,0.1,15.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.1,20.0,-,gas CC,0,0.0,123.6943521594684
+Cape Town,N1,0.1,20.0,-,gas/standby CT,0,0.0,30.9235880398671
+Cape Town,N1,0.1,20.0,-,wind,0,0.0,155.30897009966776
+Cape Town,N1,0.1,20.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.1,25.0,-,gas CC,0,0.0,93.49611542730304
+Cape Town,N1,0.1,25.0,-,gas/standby CT,0,0.0,62.15760266370697
+Cape Town,N1,0.1,25.0,-,wind,0,0.0,155.826859045505
+Cape Town,N1,0.1,25.0,-,grid,0,0.0,2.842170943040401e-14
+Abuja,N1,0.12,2.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,2.0,-,grid,0,0.0,0.0
+Abuja,N1,0.12,4.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,4.0,-,grid,0,0.0,0.0
+Abuja,N1,0.12,6.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,6.0,-,grid,0,0.0,0.0
+Abuja,N1,0.12,8.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,8.0,-,grid,0,0.0,0.0
+Abuja,N1,0.12,10.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,10.0,-,grid,0,0.0,0.0
+Abuja,N1,0.12,12.0,-,gas CC,0,0.0,-5.684341886080802e-14
+Abuja,N1,0.12,12.0,-,grid,0,0.0,-5.684341886080802e-14
+Abuja,N1,0.12,15.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,15.0,-,grid,0,0.0,0.0
+Abuja,N1,0.12,20.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.12,20.0,-,grid,0,0.0,0.0
+Abuja,N1,0.12,25.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1,0.12,25.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.12,2.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.12,2.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.12,4.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.12,4.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.12,6.0,-,gas CC,0,0.0,-2.842170943040401e-14
+Cape Town,N1,0.12,6.0,-,grid,0,0.0,-2.842170943040401e-14
+Cape Town,N1,0.12,8.0,-,gas CC,0,0.0,-5.684341886080802e-14
+Cape Town,N1,0.12,8.0,-,grid,0,0.0,-5.684341886080802e-14
+Cape Town,N1,0.12,10.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.12,10.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.12,12.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.12,12.0,-,gas/standby CT,0,0.0,128.4984802431611
+Cape Town,N1,0.12,12.0,-,wind,0,0.0,142.24924012158056
+Cape Town,N1,0.12,12.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.12,15.0,-,gas CC,0,0.0,45.95850622406641
+Cape Town,N1,0.12,15.0,-,gas/standby CT,0,0.0,103.24481327800834
+Cape Town,N1,0.12,15.0,-,wind,0,0.0,152.60165975103735
+Cape Town,N1,0.12,15.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.12,20.0,-,gas CC,0,0.0,136.06758183738123
+Cape Town,N1,0.12,20.0,-,gas/standby CT,0,0.0,18.614572333685317
+Cape Town,N1,0.12,20.0,-,wind,0,0.0,155.34107708553324
+Cape Town,N1,0.12,20.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.12,25.0,-,gas CC,0,0.0,102.73572938689222
+Cape Town,N1,0.12,25.0,-,gas/standby CT,0,0.0,52.93446088794926
+Cape Town,N1,0.12,25.0,-,wind,0,0.0,155.8350951374207
+Cape Town,N1,0.12,25.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,2.0,-,gas CC,0,0.0,8.526512829121202e-14
+Abuja,N1,0.156,2.0,-,grid,0,0.0,8.526512829121202e-14
+Abuja,N1,0.156,4.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,4.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,6.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,6.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,8.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,8.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,10.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,10.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,12.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,12.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,15.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,15.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,20.0,-,gas CC,0,0.0,0.0
+Abuja,N1,0.156,20.0,-,grid,0,0.0,0.0
+Abuja,N1,0.156,25.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1,0.156,25.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.156,2.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,2.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.156,4.0,-,gas CC,0,0.0,2.842170943040401e-14
+Cape Town,N1,0.156,4.0,-,grid,0,0.0,2.842170943040401e-14
+Cape Town,N1,0.156,6.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,6.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.156,8.0,-,gas CC,0,0.0,-5.684341886080802e-14
+Cape Town,N1,0.156,8.0,-,grid,0,0.0,-5.684341886080802e-14
+Cape Town,N1,0.156,10.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,10.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.156,12.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,12.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.156,15.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,15.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.156,20.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,20.0,-,grid,0,0.0,0.0
+Cape Town,N1,0.156,25.0,-,gas CC,0,0.0,0.0
+Cape Town,N1,0.156,25.0,-,grid,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,2.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,2.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,4.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,4.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,6.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,6.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,8.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,8.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,10.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,10.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,12.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,12.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,15.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,15.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,20.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,20.0,-,gas/standby CT,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,25.0,-,gas CC,0,0.0,0.0
+Abuja,N1_gridnotfirm,0.12,25.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,2.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,2.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,4.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,4.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,6.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,6.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,8.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,8.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,10.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,10.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,12.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,12.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,12.0,-,wind,0,0.0,156.0
+Cape Town,N1_gridnotfirm,0.12,15.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,15.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,15.0,-,wind,0,0.0,156.0
+Cape Town,N1_gridnotfirm,0.12,20.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,20.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,20.0,-,wind,0,0.0,156.0
+Cape Town,N1_gridnotfirm,0.12,25.0,-,gas CC,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,25.0,-,gas/standby CT,0,0.0,0.0
+Cape Town,N1_gridnotfirm,0.12,25.0,-,wind,0,0.0,156.0

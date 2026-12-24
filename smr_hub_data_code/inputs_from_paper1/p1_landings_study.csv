@@ -1,0 +1,14 @@
+feature_id,landing,lon,lat,cluster,cc,nearest_anchor,nearest_anchor_cc,nearest_anchor_km,nearest_domestic_anchor,nearest_domestic_km,anchors_25km,probes_25km,nearest_probe_km
+394,"Duynefontein, South Africa",18.45,-33.69,Duynefontein / Melkbosstrand / Cape Town,ZA,Cape Town,ZA,25.84714546471695,Cape Town,25.84714546471695,0,8,9.917220639346482
+492,"Mombasa, Kenya",39.67,-4.05,Mombasa / Nyali / Mtwapa,KE,Dar es Salaam,TZ,310.1804647278883,Nairobi,434.55916664585357,0,2,1.703795333047628
+697,"Lagos, Nigeria",3.42,6.44,Lagos,NG,Lagos,NG,9.904853631750559,Lagos,9.904853631750559,2,11,2.2239495074226263
+724,"Mtunzini, South Africa",31.76,-28.95,Mtunzini,ZA,Durban,ZA,109.3934787444511,Durban,109.3934787444511,0,0,108.50634376727974
+806,"Yzerfontein, South Africa",18.16,-33.35,Yzerfontein,ZA,Cape Town,ZA,68.33971868763342,Cape Town,68.33971868763342,0,0,55.39610931652374
+842,"Nyali, Kenya",39.7,-4.05,Mombasa / Nyali / Mtwapa,KE,Dar es Salaam,TZ,310.9055499732774,Nairobi,436.52634609849895,0,2,3.7452239225651542
+852,"Melkbosstrand, South Africa",18.45,-33.73,Duynefontein / Melkbosstrand / Cape Town,ZA,Cape Town,ZA,22.060807883594922,Cape Town,22.060807883594922,1,27,6.153183869242299
+1735,"Umbogintwini, South Africa",30.9,-30.02,Umbogintwini / Amanzimtoti,ZA,Durban,ZA,28.388988855494105,Durban,28.388988855494105,0,3,20.448776436002795
+1903,"Gqeberha, South Africa",25.62,-33.96,Gqeberha,ZA,Gqeberha,ZA,4.828697688435054,Gqeberha,4.828697688435054,1,3,2.629744199068425
+1904,"Kwa Ibo, Nigeria",8.0,4.54,Kwa Ibo,NG,Douala,CM,203.81132350261362,Abuja,507.0618271241237,0,0,506.8492759020182
+1917,"Amanzimtoti, South Africa",30.88,-30.06,Umbogintwini / Amanzimtoti,ZA,Durban,ZA,32.84285463636247,Durban,32.84285463636247,0,1,24.94782992646474
+1918,"Mtwapa, Kenya",39.75,-3.95,Mombasa / Nyali / Mtwapa,KE,Dar es Salaam,TZ,323.13150999671797,Nairobi,432.2622107560439,0,2,13.32798220496617
+1923,"Cape Town, South Africa",18.42,-33.92,Duynefontein / Melkbosstrand / Cape Town,ZA,Cape Town,ZA,0.8964036086176529,Cape Town,0.8964036086176529,8,54,0.16292062497465337
